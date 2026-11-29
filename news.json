@@ -2,6 +2,59 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w12-2026-11-28-daily",
+      "date": "2026-11-29T01:18:03.412Z",
+      "editorialDate": "2026-11-28",
+      "season": 2026,
+      "week": 12,
+      "slot": "daily",
+      "kind": "satire",
+      "headline": "Pat Freiermuth invoices Shake and Bake (12) for 100% of the offense after 1.1-point Friday",
+      "dek": "Freiermuth's 1.1 is every point the 3-19 team has this week. Tom Brady, still holding the meeting room key, has received the paperwork and declined to open the door.",
+      "body": [
+        "Pat Freiermuth delivered an invoice to the Shake and Bake facility on Saturday morning, addressed to head coach Tom Brady and billing the team for \"sole production of the Week 12 offense.\" The total is 1.1 points. Freiermuth scored all of them in Pittsburgh's game against Denver, and Shake and Bake (12) are still 1.1 to 119.28 behind Cazzie's on High (3), who got 52.7 from Jahmyr Gibbs and 41.5 from DeVonta Smith.",
+        "\"Every point on that board is mine,\" Freiermuth told a gathering of nobody in the parking lot, standing beside a folding table he had set up himself. \"Nobody else on this roster has delivered a point this week, which makes me the offense, the offensive line and, if I'm honest, the front office.\" He is asking for a corner locker, a 10 percent raise on a contract he says he has always had, and the title of offensive coordinator, which the team does not have.",
+        "Brady, who locked the meeting room during last week's receiver dispute and has not returned the key, received the invoice through the door slot. He answered with a one-line memo reading \"Hearing to be scheduled.\" Freiermuth responded by filing a motion to move the hearing up, then a second motion objecting to the first. Asked for comment, Brady said the meeting room remains closed to anyone who files more paper than he scores, a standard the head coach himself has not been asked to meet.",
+        "The numbers do not help his case, though they do not hurt it either. Freiermuth was projected for 9.57 and finished at 1.1, which still beats expectations only in the sense that nobody else has played yet. Shake and Bake are 3-19 with 1,205.34 points, the lowest total in the league, and carry a projection of 127.20 into the rest of the week. Cam Ward, Quinshon Judkins and the rest of the roster are all due on Sunday, and the team insists the invoice will be withdrawn if they outscore him.",
+        "Freiermuth is not waiting to find out. He has already printed a second invoice, reading \"1.1 points, plus interest,\" and was last seen taping it to the door of the meeting room he is not allowed into."
+      ],
+      "teams": [
+        8
+      ],
+      "eventKeys": [],
+      "ballotCount": 5,
+      "watchLabel": "Players to watch",
+      "watch": [
+        {
+          "name": "Pat Freiermuth",
+          "pos": "TE",
+          "nfl": "PIT",
+          "team": 8,
+          "note": "Scored 1.1 against Denver, which is the team's entire total this week, and has billed for it.",
+          "proj": 9.57,
+          "rank": "TE27"
+        },
+        {
+          "name": "Cam Ward",
+          "pos": "QB",
+          "nfl": "TEN",
+          "team": 8,
+          "note": "Projected for 21.08 on Sunday, and the largest figure Freiermuth's invoice would have to compete with.",
+          "proj": 21.08,
+          "rank": "QB26"
+        },
+        {
+          "name": "Quinshon Judkins",
+          "pos": "RB",
+          "nfl": "CLE",
+          "team": 8,
+          "note": "Projected for 20.27 against Las Vegas, and in no hurry to read the paperwork.",
+          "proj": 20.27,
+          "rank": "RB18"
+        }
+      ]
+    },
+    {
       "id": "2026-w12-2026-11-28-moves",
       "date": "2026-11-28T11:48:19.537Z",
       "editorialDate": "2026-11-28",
