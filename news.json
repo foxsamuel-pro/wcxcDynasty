@@ -2,6 +2,97 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w12-2026-11-29-snf-recap",
+      "date": "2026-11-30T11:37:40.646Z",
+      "editorialDate": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "slot": "snf-recap",
+      "kind": "recap",
+      "headline": "The Simpsons (5) beat Muffin Toppers (1) 154.26 to 142.74 as Sunday settles four matchups",
+      "dek": "The Ripple Effect 👑 (4) and Lip-Pickers (2) both cleared 200, and Dead Sons managed 110.08. Monday night still has a say in the other three games.",
+      "body": [
+        "Sunday ended with the week's most notable result already in the books: The Simpsons (5) beat Muffin Toppers (1) 154.26 to 142.74, and neither team has a player left to use. Muffin Toppers were the poll favorite and scored above the 136.8 median, which is a good week by most standards. They lost because REFUGEES scored more. Josh Allen gave REFUGEES only 6.74 on Thanksgiving night, and the rest of the roster covered it. T.J. Hockenson scored 22.8, Christian McCaffrey 22.6, Sam LaPorta 17.4 and Tommy DeVito, starting for New England, 18.72.",
+        "Muffin Toppers' day went the other way. Javonte Williams scored 34.8 in Dallas, but Jaylen Warren finished at 7.1 and Matthew Golden at 5.4, and Jordan Love was held to 10.02 against a 26.47 projection. Muffin Toppers played the full 142.74 and had nothing left to spend.",
+        "The biggest score among finished teams belongs to The Ripple Effect 👑 (4) at 209.5, against Beasty Boys💩 (9). Jonathan Taylor did most of the work with 36.4 for Indianapolis, followed by Bijan Robinson at 33.3 and Trey McBride at 23.2. Mike Evans, who arrived in a trade this week, gave Ripple Effect 5.9 in his first game. Beasty Boys are at 124.92 with Bryce Young and Bucky Irving still to play Monday night, and they need another 84.58 to catch up.",
+        "Lip-Pickers (2) finished at 200.5 and beat Parkers Dead Sons (8) by 90.42. That includes 3.0 from Ja'Marr Chase, who was projected for 26.4. Rhamondre Stevenson covered it with 44 for New England, and D'Andre Swift added 31.7. Dead Sons ended at 110.08. Jaxon Smith-Njigba had 26.3 and Rome Odunze 26.7, but Colston Loveland posted -0.5, Bo Nix 3.66 and Chase Brown 3.5.",
+        "Three matchups are still open. The Phantom Troupe (3) lead Shake and Bake (12) 209.62 to 73.46 and have Chuba Hubbard to come on Monday night, so that one is effectively settled. Shake and Bake's total includes Cam Ward's 31.62 and Josh Johnson's -2.36 in Arizona. Commercial Break (6) lead Smiling through it all (11) 137.78 to 116.66 and have Darren Waller on Monday night.",
+        "The Tax (7) are the only open game with some doubt. Chinese Sweatshop (10) have finished at 135.82, and The Tax sit at 99.22 with Tetairoa McMillan, projected for 18.96, their last player. The Tax need 36.6 and there is only one player left to supply it. Sweatshop got 25 from Malachi Fields and 22.8 from Michael Mayer, both well above projection, and they would prefer not to explain how."
+      ],
+      "teams": [
+        11,
+        7
+      ],
+      "eventKeys": [],
+      "ballotCount": 5,
+      "box": {
+        "label": "Week 12 · featured matchup",
+        "final": true,
+        "sides": [
+          {
+            "team": 7,
+            "score": 142.74
+          },
+          {
+            "team": 11,
+            "score": 154.26
+          }
+        ]
+      },
+      "watchLabel": "Who decided it — and who is still to play",
+      "watch": [
+        {
+          "name": "Josh Allen",
+          "pos": "QB",
+          "nfl": "BUF",
+          "team": 11,
+          "note": "Scored 6.74 against a 30.68 projection and The Simpsons still won, which they will not mention.",
+          "proj": 30.68,
+          "score": 6.74,
+          "rank": "QB29"
+        },
+        {
+          "name": "Jonathan Taylor",
+          "pos": "RB",
+          "nfl": "IND",
+          "team": 1,
+          "note": "His 36.4 was the top score on The Ripple Effect's 209.5 and well above his 24.73 projection.",
+          "proj": 24.73,
+          "score": 36.4,
+          "rank": "RB3"
+        },
+        {
+          "name": "Rhamondre Stevenson",
+          "pos": "RB",
+          "nfl": "NE",
+          "team": 6,
+          "note": "Scored 44 for New England on a 21.63 projection and covered for Ja'Marr Chase's 3.0.",
+          "proj": 21.63,
+          "score": 44,
+          "rank": "RB2"
+        },
+        {
+          "name": "Jaxon Smith-Njigba",
+          "pos": "WR",
+          "nfl": "SEA",
+          "team": 5,
+          "note": "Scored 26.3, the best finish on a Dead Sons roster that otherwise lost by 90.42.",
+          "proj": 31.19,
+          "score": 26.3,
+          "rank": "WR3"
+        },
+        {
+          "name": "Tetairoa McMillan",
+          "pos": "WR",
+          "nfl": "CAR",
+          "team": 2,
+          "note": "The only Tax player left, and he is projected for 18.96 against a 36.6-point deficit.",
+          "proj": 18.96,
+          "rank": "WR17"
+        }
+      ]
+    },
+    {
       "id": "2026-w12-2026-11-28-daily",
       "date": "2026-11-29T01:18:03.412Z",
       "editorialDate": "2026-11-28",
