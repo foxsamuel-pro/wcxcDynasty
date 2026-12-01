@@ -2,6 +2,88 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w13-2026-12-01-moves",
+      "date": "2026-12-01T09:52:17.092Z",
+      "editorialDate": "2026-12-01",
+      "season": 2026,
+      "week": 13,
+      "slot": "moves",
+      "kind": "injury",
+      "headline": "Tee Higgins, Josh Jacobs and Bhayshul Tuten are ruled out, hitting The Simpsons, The Tax and Shake and Bake",
+      "dek": "Each was projected above 20 points for Week 13. The Simpsons are 15-9, The Tax 10-14 and Shake and Bake 3-21, and all three face opponents projected within reach or ahead.",
+      "body": [
+        "Three starters across three matchups are now listed out for Week 13, and each was projected for more than 20 points. Nothing has been played yet, so what follows is the size of the loss against what each team was expected to score.",
+        "The Simpsons lose Tee Higgins, who was projected at 21.17 as the ninth-ranked receiver of the week against Cleveland. REFUGEES are 15-9 and carry a projected 206.03 into Lip-Pickers' 197.24, so the lead they were given is about nine points. Higgins's number is more than twice that. The matchup has a further wrinkle: Lip-Pickers have Ja'Marr Chase and Samaje Perine in the same Bengals game, and REFUGEES also have Shedeur Sanders on the Cleveland side of it.",
+        "The Tax lose Josh Jacobs, projected at 20.51 and the thirteenth-ranked back, in Green Bay's game at New Orleans. The Tax are 10-14, and their 210.43 projection edges Phantom Troupe's 202.52 by under eight points. Jacobs's share of that total is about a tenth. Tucker Kraft plays in the same Packers game and is projected at 16.64, so The Tax's Sunday now leans on that offense without its lead back.",
+        "Shake and Bake lose Bhayshul Tuten, projected at 22.52 as the eighth-ranked back against Chicago. Only Cam Ward, at 25.44, was projected higher on the roster. Shake and Bake are 3-21 and the lowest-scoring team in the league, and they enter the week projected at 145.26 against Beasty Boys at 175.04. Head coach Tom Brady has not commented on the loss.",
+        "The Simpsons' Antonio Brown and The Tax's Will Smith are both listed as head coaches and both have a week to explain this to their managers.",
+        "Higgins and Tuten are both in Sunday afternoon games, and Jacobs is in the same window, so none of the three teams has a game to watch before then to learn how the week is going."
+      ],
+      "teams": [
+        11,
+        6
+      ],
+      "eventKeys": [
+        "2026:injury:5850:Out",
+        "2026:injury:12490:Out",
+        "2026:injury:6801:Out"
+      ],
+      "ballotCount": 0,
+      "injIds": [
+        "5850:Out",
+        "12490:Out",
+        "6801:Out"
+      ],
+      "watchLabel": "Players to watch",
+      "watch": [
+        {
+          "name": "Tee Higgins",
+          "pos": "WR",
+          "nfl": "CIN",
+          "team": 11,
+          "note": "Ruled out for Cincinnati at Cleveland. His 21.17 projection was the largest on The Simpsons' receiver group.",
+          "proj": 21.17,
+          "rank": "WR9"
+        },
+        {
+          "name": "Ja'Marr Chase",
+          "pos": "WR",
+          "nfl": "CIN",
+          "team": 6,
+          "note": "Plays the same Bengals game for Lip-Pickers, who are projected 197.24 against REFUGEES' 206.03.",
+          "proj": 22.88,
+          "rank": "WR6"
+        },
+        {
+          "name": "Josh Jacobs",
+          "pos": "RB",
+          "nfl": "GB",
+          "team": 2,
+          "note": "Ruled out for Green Bay at New Orleans. He was projected at 20.51 in a matchup The Tax lead by under eight.",
+          "proj": 20.51,
+          "rank": "RB13"
+        },
+        {
+          "name": "Tucker Kraft",
+          "pos": "TE",
+          "nfl": "GB",
+          "team": 2,
+          "note": "Kraft is in the same Packers game and is projected at 16.64, a larger share of The Tax's Sunday now.",
+          "proj": 16.64,
+          "rank": "TE6"
+        },
+        {
+          "name": "Bhayshul Tuten",
+          "pos": "RB",
+          "nfl": "JAX",
+          "team": 8,
+          "note": "Ruled out for Jacksonville at Chicago. Only Cam Ward carried a higher projection on Shake and Bake.",
+          "proj": 22.52,
+          "rank": "RB8"
+        }
+      ]
+    },
+    {
       "id": "2026-w12-2026-11-29-snf-recap",
       "date": "2026-11-30T11:37:40.646Z",
       "editorialDate": "2026-11-29",
