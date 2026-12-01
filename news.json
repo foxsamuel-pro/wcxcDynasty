@@ -2,6 +2,99 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w12-2026-11-30-mnf-recap",
+      "date": "2026-12-01T11:41:57.078Z",
+      "editorialDate": "2026-11-30",
+      "season": 2026,
+      "week": 12,
+      "slot": "mnf-recap",
+      "kind": "recap",
+      "headline": "Cazzie's on High (3) hang 259.62 on Shake and Bake (12) as Chuba Hubbard's 50 on Monday night closes Week 12",
+      "dek": "The week's top score came with a 186.16-point margin. The Simpsons (5) beat Muffin Toppers (1) by 11.52, and Muffin Toppers still cleared the median by 0.53.",
+      "body": [
+        "Monday night finished Week 12 the way most of it went for Cazzie's on High (3). Chuba Hubbard scored 50 against Tampa Bay, the second-best running back line of the week, against a projection of 22.68. Phantom Troupe finished at 259.62, the highest total in the league, and beat Shake and Bake (12) by 186.16.",
+        "Hubbard was not the only reason. Jahmyr Gibbs scored 52.7 on Thanksgiving, the top mark of any player this week, and DeVonta Smith added 41.5. Those three account for 144.2 points. Shake and Bake finished at 73.46. Cam Ward gave them 31.62, and Josh Johnson returned -2.36 behind him.",
+        "The Simpsons (5) took the most meaningful upset. They beat Muffin Toppers (1) 154.26 to 142.74, a result Sunday's recap had already called. Muffin Toppers lost the head-to-head but beat the 142.21 median by 0.53, so they leave the week with one result out of two. Commercial Break (6) went the other way. Their 141.68 beat Smiling through it all (11) by 25.02 but missed the median by 0.53, and Darren Waller's 3.9 on Monday night did not close the gap.",
+        "Chinese Sweatshop (10) beat The Tax (7) 135.82 to 114.92. Malachi Fields scored 25 and Michael Mayer 22.8 for Sweatshop, while Keon Coleman's 0 and Tucker Kraft's 3.4 sank The Tax. Tetairoa McMillan's 15.7 on Monday night was the one Tax starter in the late game.",
+        "The Ripple Effect 👑 (4) beat Beasty Boys💩 (9) 209.5 to 184.58. Beasty Boys got a lot from Monday night: Bucky Irving scored 34.7 and Bryce Young 24.96. Their 184.58 was the highest losing score of the week. Ripple Effect's Jonathan Taylor scored 36.4 and Bijan Robinson 33.3, and that was enough.",
+        "Lip-Pickers (2) took Parkers Dead Sons (8) 200.5 to 110.08. Rhamondre Stevenson's 44 did most of that work, and Ja'Marr Chase's 3 hardly mattered. Dead Sons got 26.3 from Jaxon Smith-Njigba and 26.7 from Rome Odunze, then watched Colston Loveland finish at -0.5 and Bo Nix at 3.66.",
+        "Six teams beat the median: Cazzie's on High, Ripple Effect, Lip-Pickers, Beasty Boys, The Simpsons and Muffin Toppers. Five of them came in ranked in the top five of the poll."
+      ],
+      "teams": [
+        4,
+        8
+      ],
+      "eventKeys": [],
+      "ballotCount": 5,
+      "box": {
+        "label": "Week 12 · featured matchup",
+        "final": true,
+        "sides": [
+          {
+            "team": 4,
+            "score": 259.62
+          },
+          {
+            "team": 8,
+            "score": 73.46
+          }
+        ]
+      },
+      "watchLabel": "Who decided it — and who is still to play",
+      "watch": [
+        {
+          "name": "Chuba Hubbard",
+          "pos": "RB",
+          "nfl": "CAR",
+          "team": 4,
+          "note": "Scored 50 on Monday night against Tampa Bay, projected for 22.68, and finished as the week's second-best running back.",
+          "proj": 22.68,
+          "score": 50,
+          "rank": "RB2"
+        },
+        {
+          "name": "Jahmyr Gibbs",
+          "pos": "RB",
+          "nfl": "DET",
+          "team": 4,
+          "note": "His 52.7 on Thanksgiving was the highest individual score of Week 12.",
+          "proj": 37.32,
+          "score": 52.7,
+          "rank": "RB1"
+        },
+        {
+          "name": "DeVonta Smith",
+          "pos": "WR",
+          "nfl": "PHI",
+          "team": 4,
+          "note": "Scored 41.5 and finished as the top receiver of the week.",
+          "proj": 18.7,
+          "score": 41.5,
+          "rank": "WR1"
+        },
+        {
+          "name": "Cam Ward",
+          "pos": "QB",
+          "nfl": "TEN",
+          "team": 8,
+          "note": "Gave Shake and Bake 31.62, well above his projection, in a 73.46-point week.",
+          "proj": 20.77,
+          "score": 31.62,
+          "rank": "QB4"
+        },
+        {
+          "name": "Josh Johnson",
+          "pos": "QB",
+          "nfl": "ARI",
+          "team": 8,
+          "note": "Finished at -2.36 against a projection of 22.14.",
+          "proj": 22.14,
+          "score": -2.36,
+          "rank": "QB86"
+        }
+      ]
+    },
+    {
       "id": "2026-w13-2026-12-01-moves",
       "date": "2026-12-01T09:52:17.092Z",
       "editorialDate": "2026-12-01",
