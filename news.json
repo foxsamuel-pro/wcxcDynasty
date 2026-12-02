@@ -2,6 +2,35 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w13-2026-12-02-moves",
+      "date": "2026-12-02T18:08:22.833Z",
+      "editorialDate": "2026-12-02",
+      "season": 2026,
+      "week": 13,
+      "slot": "moves",
+      "kind": "trade",
+      "headline": "The Simpsons (5) send $1 of waiver budget to Shake and Bake (12) in a trade with no players in it",
+      "dek": "No players and no picks moved. REFUGEES are 15-9, Shake and Bake are 3-21, and the whole deal is one dollar.",
+      "body": [
+        "The Simpsons (5) and Shake and Bake (12) completed a trade on Wednesday, and the only asset in it is $1 of waiver budget. REFUGEES sent the dollar. Shake and Bake received it. Nothing else changed hands, so neither lineup is different this morning.",
+        "The teams are far apart. REFUGEES are 15-9 with 1,855.54 points scored and 1,748.08 against. Shake and Bake are 3-21 and have scored 1,278.8, the lowest total in the league, against 2,015.64 allowed. They hold the top spot in the projected draft order, and a dollar of spending money is the sort of thing a team in that position might want for the waiver wire.",
+        "The trade was agreed by Noah for Shake and Bake and Sam for REFUGEES. Neither side gave up a player to get it done, and neither lineup gains anything on paper. The deal was completed, but it moves no points.",
+        "The timing is what makes it worth a note. Week 13 starts with Thursday night's Chiefs-Rams game, and both teams have a matchup to play. Shake and Bake face Beasty Boys💩 (8) with a projection of 159.14 against 177.89. REFUGEES meet Lip-Pickers (2), projected at 203.45 to 199.62. The Simpsons are the slight projected favorite in one of the week's closest games, and a dollar is not going to decide it.",
+        "The league does not publish what the dollar was for. Whether it buys a waiver claim or settles something between the two managers, Shake and Bake's head coach Tom Brady and REFUGEES' head coach Antonio Brown have not commented on the deal."
+      ],
+      "teams": [
+        11,
+        8
+      ],
+      "eventKeys": [
+        "trade:1433905525598195712"
+      ],
+      "ballotCount": 3,
+      "txIds": [
+        "1433905525598195712"
+      ]
+    },
+    {
       "id": "2026-w12-2026-11-30-mnf-recap",
       "date": "2026-12-01T11:41:57.078Z",
       "editorialDate": "2026-11-30",
