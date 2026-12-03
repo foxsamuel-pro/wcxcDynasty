@@ -2,6 +2,60 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w13-2026-12-03-daily",
+      "date": "2026-12-03T22:03:46.563Z",
+      "editorialDate": "2026-12-03",
+      "season": 2026,
+      "week": 13,
+      "slot": "daily",
+      "kind": "poll",
+      "headline": "Cazzie's on High (1) take every first-place vote in the Week 13 poll as Muffin Toppers (3) slide two spots",
+      "dek": "Four ballots are in. Phantom Troupe finish on 48 points, Lip-Pickers (2) hold second, and Shake and Bake (12) are last on all four.",
+      "body": [
+        "Cazzie's on High lead the Week 13 poll with four ballots counted and four first-place votes, 48 points out of a possible 48. They were third a week ago. Phantom Troupe are 20-4 with 2,183.82 points, the most in the league, and no voter put them lower than first.",
+        "Lip-Pickers (2) are second on 43 points. They are 21-3 and have scored 2,155.58, and three of the four ballots had them second. The exception put them third behind Muffin Toppers. Muffin Toppers (3) fall from first to third on 40. They have the best record in the league at 22-2, but they have scored 156.46 fewer points than Phantom Troupe, and the voters weighed that more heavily than the record. Their highest placing on any ballot was second.",
+        "The Ripple Effect 👑 (4) are fourth on 37 points and were on no ballot higher than third. They are 16-8 with 2,173.10 points for, 10.72 behind Phantom Troupe on scoring. The Simpsons (5) are fifth on 32 and were fifth on every ballot, the most uniform result in the poll. REFUGEES are 15-9. Commercial Break (6) are sixth on 28 and were also sixth on every ballot at 12-12.",
+        "The Tax (7) hold seventh on 23 points at 10-14. Beasty Boys💩 (8) climb one place to eighth, and Dead Sons (9) drop one to ninth. Beasty Boys are 7-17 and Dead Sons are 9-15, though Dead Sons have scored 18.74 points fewer. Chinese Sweatshop (10) are 5-19 and tenth. Smiling through it all (11) are 4-20 and eleventh. Shake and Bake (12) are 3-21 with 1,278.80 points scored and received 4 points in total, the fewest possible.",
+        "The top of the poll gets tested straight away. Phantom Troupe face The Tax, projected at 216.15 to 202.35, with Jahmyr Gibbs the highest-projected player on the board at 38.68. Lip-Pickers meet REFUGEES, who are projected five points ahead, 203.19 to 198.49, in the one game where the projection and the poll disagree. Muffin Toppers are projected to beat Commercial Break by roughly 56, and Ripple Effect by about 116 over Chinese Sweatshop."
+      ],
+      "teams": [
+        4,
+        6
+      ],
+      "eventKeys": [],
+      "ballotCount": 4,
+      "watchLabel": "Players to watch",
+      "watch": [
+        {
+          "name": "Jahmyr Gibbs",
+          "pos": "RB",
+          "nfl": "DET",
+          "team": 4,
+          "note": "Projected as the top running back of the week at 38.68, and the largest single reason Phantom Troupe are favored over The Tax.",
+          "proj": 38.68,
+          "rank": "RB1"
+        },
+        {
+          "name": "Joe Burrow",
+          "pos": "QB",
+          "nfl": "CIN",
+          "team": 4,
+          "note": "Projected for 31.29 against Cleveland as the fourth-ranked quarterback, which matters in a game where the projected gap is under 14.",
+          "proj": 31.29,
+          "rank": "QB4"
+        },
+        {
+          "name": "Bijan Robinson",
+          "pos": "RB",
+          "nfl": "ATL",
+          "team": 1,
+          "note": "Projected for 31.88, and Ripple Effect's best chance to close ground on the leader in the poll.",
+          "proj": 31.88,
+          "rank": "RB2"
+        }
+      ]
+    },
+    {
       "id": "2026-w13-2026-12-02-moves",
       "date": "2026-12-02T18:08:22.833Z",
       "editorialDate": "2026-12-02",
