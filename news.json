@@ -2,6 +2,102 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w13-2026-12-03-tnf-recap",
+      "date": "2026-12-04T09:41:50.974Z",
+      "editorialDate": "2026-12-03",
+      "season": 2026,
+      "week": 13,
+      "slot": "tnf-recap",
+      "kind": "recap",
+      "headline": "Kenneth Walker III's 22.5 puts The Tax (7) ahead of Cazzie's on High (1) after Thursday night",
+      "dek": "Chiefs-Rams is final and Walker was the best score on the slate. Phantom Troupe have not played yet, so the lead is Thursday's only head-to-head result.",
+      "body": [
+        "Kenneth Walker III gave The Tax (7) the best night of anyone in Week 13. He finished with 22.5 against a projection of 25.07, and no other player in Chiefs-Rams came close to that number for a fantasy team in this league. The Tax are 10-14 and lead Cazzie's on High (1) 22.5 to 0.",
+        "That lead is smaller than it looks. Phantom Troupe are 20-4, own the league's highest scoring total and carry a projection of 216.63 into the weekend, against 200.56 for The Tax. Jahmyr Gibbs alone is projected for 38.68. The Tax have 22.5 banked and a lot of their roster still waiting on Sunday.",
+        "The closest game involving Thursday's players is The Ripple Effect 👑 (4) against Chinese Sweatshop (10). Ripple Effect lead 21 to 15.04. Patrick Mahomes scored 19 against a projection of 27.7, and Kyren Williams added 2. For Chinese Sweatshop, Matthew Stafford scored 15.04 against a projection of 20.69, which is all of the team's score so far. Ripple Effect are 16-8 and Sweatshop are 5-19, and the two are projected 210.11 to 112.76 for the week. Stafford has already supplied about a seventh of that.",
+        "Smiling through it all (11) lead Parkers Dead Sons (9) 16.3 to 0. Blake Corum scored 16 and Xavier Smith added 0.3, so the 4-20 team has a lead on a team projected for 197.14, against 128.41 for Smiling through it all. Dead Sons have Jaxon Smith-Njigba, projected for 35.98, on Monday night. Gods Favorite Jew are not likely to hold on past that.",
+        "Travis Kelce gave Muffin Toppers (3) 7.9 against a projection of 17.54, and they lead Commercial Break 7.9 to 0. Muffin Toppers are 22-2 and are projected 206.47 to 160.11. Konata Mumpfield scored 7.8 for The Simpsons (5), who lead Lip-Pickers (2) by that margin before Sunday starts.",
+        "Nothing is decided. Every other game this week starts Sunday or Monday, and Thursday's scores are the only ones counting."
+      ],
+      "teams": [
+        2,
+        4
+      ],
+      "eventKeys": [],
+      "ballotCount": 4,
+      "box": {
+        "label": "Week 13 · featured matchup",
+        "final": false,
+        "sides": [
+          {
+            "team": 2,
+            "score": 22.5,
+            "proj": 200.56,
+            "win": 0.40803188956578507
+          },
+          {
+            "team": 4,
+            "score": 0,
+            "proj": 216.63,
+            "win": 0.5919681104342149
+          }
+        ]
+      },
+      "watchLabel": "Who decided it — and who is still to play",
+      "watch": [
+        {
+          "name": "Kenneth Walker III",
+          "pos": "RB",
+          "nfl": "KC",
+          "team": 2,
+          "note": "Scored 22.5 against a 25.07 projection and is the reason The Tax lead Phantom Troupe before Phantom Troupe have played.",
+          "proj": 25.07,
+          "score": 22.5,
+          "rank": "RB1"
+        },
+        {
+          "name": "Patrick Mahomes",
+          "pos": "QB",
+          "nfl": "KC",
+          "team": 1,
+          "note": "Finished with 19 against a projection of 27.7, still enough to put Ripple Effect ahead of Chinese Sweatshop.",
+          "proj": 27.7,
+          "score": 19,
+          "rank": "QB1"
+        },
+        {
+          "name": "Matthew Stafford",
+          "pos": "QB",
+          "nfl": "LAR",
+          "team": 3,
+          "note": "His 15.04 against a 20.69 projection is every point Chinese Sweatshop have this week.",
+          "proj": 20.69,
+          "score": 15.04,
+          "rank": "QB2"
+        },
+        {
+          "name": "Blake Corum",
+          "pos": "RB",
+          "nfl": "LAR",
+          "team": 9,
+          "note": "Scored 16 and carries Smiling through it all to a lead over Dead Sons.",
+          "proj": 22.21,
+          "score": 16,
+          "rank": "RB2"
+        },
+        {
+          "name": "Travis Kelce",
+          "pos": "TE",
+          "nfl": "KC",
+          "team": 7,
+          "note": "Scored 7.9 against a projection of 17.54, leaving Muffin Toppers with a modest lead over Commercial Break.",
+          "proj": 17.54,
+          "score": 7.9,
+          "rank": "TE4"
+        }
+      ]
+    },
+    {
       "id": "2026-w13-2026-12-03-daily",
       "date": "2026-12-03T22:03:46.563Z",
       "editorialDate": "2026-12-03",
