@@ -2,6 +2,75 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w13-2026-12-06-moves",
+      "date": "2026-12-06T22:38:36.068Z",
+      "editorialDate": "2026-12-06",
+      "season": 2026,
+      "week": 13,
+      "slot": "moves",
+      "kind": "injury",
+      "headline": "Jayden Daniels is listed out after a 0.4 for Lip-Pickers (2), who trail REFUGEES 138.6 to 111.6",
+      "dek": "Daniels was projected for 31.72 and finished with 0.4, the biggest single shortfall on the Lip-Pickers roster. Lip-Pickers are 21-3 and still hold CeeDee Lamb on Monday night.",
+      "body": [
+        "Jayden Daniels is listed out, and his Week 13 is already over. Washington's game against Tennessee is final, and Daniels finished with 0.4 points against a projection of 31.72. That is the QB28 score for the week from a player projected as the third-best quarterback on the board.",
+        "The cost lands on Lip-Pickers, who are 21-3 and have scored 2,155.58 points this season. They now trail REFUGEES 138.6 to 111.6 in a game projected to finish 175.93 to 146.64. The 31.32 points between Daniels's projection and his score is larger than the 27-point deficit Lip-Pickers face.",
+        "The rest of the roster did what it could. Ja'Marr Chase put up 31.2, Drake London 23.8 and George Kittle 16.3, and Devin Singletary added 13.2. Chris Rodriguez Jr. (3.7) and D'Andre Swift (4.5) both finished well below their projections. Treylon Burks, Daniels's Washington teammate, scored 10.6 against a projection of 10.04.",
+        "Lip-Pickers have two players left. Lamb is projected for 22.23 on Monday night, and Rhamondre Stevenson has about 12.8 projected points left in New England's game with Buffalo. That is roughly 35 points of projection against a 27-point deficit, so the game is still open. Lip-Pickers' 111.6 is also above the 105.47 median as it stands, though the median can move until the last games finish.",
+        "REFUGEES have less to play for but more variance. Josh Allen has 11.44 and is projected for 32.68, with about 21 projected points still to come. T.J. Hockenson has 3.7 and Jaylen Waddle has 10.9, with the Denver game still going. Tyler Allgeier already has 21, and nothing more is projected from him.",
+        "The Daniels line is the one that shaped the result. Lip-Pickers have the better season and the better poll position, and on Sunday afternoon they have a quarterback listed out with 0.4 points to his name."
+      ],
+      "teams": [
+        6,
+        11
+      ],
+      "eventKeys": [
+        "2026:injury:11566:Out"
+      ],
+      "ballotCount": 4,
+      "injIds": [
+        "11566:Out"
+      ],
+      "watchLabel": "Players to watch",
+      "watch": [
+        {
+          "name": "Jayden Daniels",
+          "pos": "QB",
+          "nfl": "WAS",
+          "team": 6,
+          "note": "Listed out after 0.4 points against a 31.72 projection. His game is final, so the shortfall is fixed.",
+          "proj": 31.72,
+          "rank": "QB3"
+        },
+        {
+          "name": "CeeDee Lamb",
+          "pos": "WR",
+          "nfl": "DAL",
+          "team": 6,
+          "note": "Projected for 22.23 on Monday night and the largest single swing left for Lip-Pickers.",
+          "proj": 22.23,
+          "rank": "WR8"
+        },
+        {
+          "name": "Rhamondre Stevenson",
+          "pos": "RB",
+          "nfl": "NE",
+          "team": 6,
+          "note": "Has 7.9 and about 12.8 projected points left in New England-Buffalo.",
+          "proj": 20.72,
+          "rank": "RB12"
+        },
+        {
+          "name": "Josh Allen",
+          "pos": "QB",
+          "nfl": "BUF",
+          "team": 11,
+          "note": "Has 11.44 against a 32.68 projection, so REFUGEES still have about 21 points of upside from him.",
+          "proj": 32.68,
+          "rank": "QB1"
+        }
+      ]
+    },
+    {
       "id": "2026-w13-2026-12-04-moves",
       "date": "2026-12-05T01:49:04.285Z",
       "editorialDate": "2026-12-04",
