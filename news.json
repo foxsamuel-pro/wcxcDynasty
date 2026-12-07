@@ -2,6 +2,95 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w13-2026-12-06-snf-recap",
+      "date": "2026-12-07T04:10:37.797Z",
+      "editorialDate": "2026-12-06",
+      "season": 2026,
+      "week": 13,
+      "slot": "snf-recap",
+      "kind": "recap",
+      "headline": "The Tax (7) beat Cazzie's on High (1) 173.76 to 129.08 as Justin Jefferson's 42.4 headlines Sunday",
+      "dek": "Jefferson scored more than twice his projection and Nico Collins managed 4 for Phantom Troupe. Five matchups still wait on Monday night, but only one of them is really open.",
+      "body": [
+        "The biggest result of Week 13 is final and it is an upset. The Tax (7) finished at 173.76 against 129.08 for Cazzie's on High (1), a 44.68-point margin over the poll's top-ranked team. Justin Jefferson did most of it: 42.4 against a projection of 21.73, the best score of the week at any position. Tetairoa McMillan added 22.9, Kenneth Walker III's 22.5 from Thursday night held up, and Aaron Jones Sr. came in at 19.8. The Minnesota-Carolina game gave The Tax three of those scorers.",
+        "Phantom Troupe were undone by the other end of the board. Nico Collins was projected for 19.13 and finished with 4, Chig Okonkwo had 3.2 and Joe Burrow 14.84 against a projection near 30. Jahmyr Gibbs led them with 26, and it was not enough.",
+        "The Simpsons (5) finished at 177.34, the highest total of the day, and their opponent has not finished. Tyler Allgeier had 31.3, the top running back score of the week, Josh Allen 28.08, Shedeur Sanders 27.86 and Christian McCaffrey 27.3. Lip-Pickers (2) are at 122.3 and have only CeeDee Lamb left, projected for 22.23. Jayden Daniels, listed out, produced 0.4 against a 31.72 projection, which is where that game was lost. Ja'Marr Chase's 31.2 was the best thing Lip-Pickers had.",
+        "Beasty Boys (8) are at 195.06 and effectively finished against Shake and Bake (12), who have 107.16. Pat Bryant scored 32.5 on a projection of 11.41 and Carnell Tate had 31.7. Shake and Bake still have three Seattle players on Monday night, Zach Charbonnet, Cooper Kupp and AJ Barner, with a combined projection of about 48 against an 88-point gap.",
+        "The Ripple Effect 👑 (4) are done at 143.68, and Kirk Cousins supplied 29.68 of it. Chinese Sweatshop (10) sit at 73.04 with Rashid Shaheed left, projected for 9.01. Isaiah Likely's 23.2 was the best of their day. Parkers Dead Sons (9) lead Smiling through it all (11) 131.94 to 93.72. Rome Odunze scored 28.4 and Bo Nix 27.42, while Rico Dowdle posted -0.2. Jaxon Smith-Njigba, projected for 35.47, plays Monday and can only add. Smiling through it all need a big night from Ryan Flournoy, projected for 10.25.",
+        "The one game that is actually open is Muffin Toppers (3) against Commercial Break (6). Muffin Toppers lead 121.72 to 89.32, but Commercial Break still have Dak Prescott (25.8 projected) and George Pickens (17.64) in Dallas, while Muffin Toppers have Javonte Williams (19.35) in the same game. Seattle and Dallas will settle it Monday."
+      ],
+      "teams": [
+        2,
+        4
+      ],
+      "eventKeys": [],
+      "ballotCount": 4,
+      "box": {
+        "label": "Week 13 · featured matchup",
+        "final": true,
+        "sides": [
+          {
+            "team": 2,
+            "score": 173.76
+          },
+          {
+            "team": 4,
+            "score": 129.08
+          }
+        ]
+      },
+      "watchLabel": "Who decided it — and who is still to play",
+      "watch": [
+        {
+          "name": "Justin Jefferson",
+          "pos": "WR",
+          "nfl": "MIN",
+          "team": 2,
+          "note": "Scored 42.4 against a 21.73 projection and is the reason The Tax won the week's biggest game.",
+          "proj": 21.73,
+          "score": 42.4,
+          "rank": "WR1"
+        },
+        {
+          "name": "Nico Collins",
+          "pos": "WR",
+          "nfl": "HOU",
+          "team": 4,
+          "note": "Projected for 19.13 and finished with 4 in Phantom Troupe's loss.",
+          "proj": 19.13,
+          "score": 4,
+          "rank": "WR65"
+        },
+        {
+          "name": "Jaxon Smith-Njigba",
+          "pos": "WR",
+          "nfl": "SEA",
+          "team": 5,
+          "note": "Projected for 35.47 on Monday night, with Dead Sons already ahead by 38.22.",
+          "proj": 35.47,
+          "rank": "WR1"
+        },
+        {
+          "name": "Javonte Williams",
+          "pos": "RB",
+          "nfl": "DAL",
+          "team": 7,
+          "note": "Muffin Toppers' only player left, with a 32.4-point lead to protect.",
+          "proj": 19.35,
+          "rank": "RB17"
+        },
+        {
+          "name": "Dak Prescott",
+          "pos": "QB",
+          "nfl": "DAL",
+          "team": 12,
+          "note": "Commercial Break's best chance of catching up, projected for 25.8 on Monday.",
+          "proj": 25.8,
+          "rank": "QB14"
+        }
+      ]
+    },
+    {
       "id": "2026-w13-2026-12-06-moves",
       "date": "2026-12-06T22:38:36.068Z",
       "editorialDate": "2026-12-06",
