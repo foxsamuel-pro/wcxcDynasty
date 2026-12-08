@@ -2,6 +2,98 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w13-2026-12-07-mnf-recap",
+      "date": "2026-12-08T07:04:39.334Z",
+      "editorialDate": "2026-12-07",
+      "season": 2026,
+      "week": 13,
+      "slot": "mnf-recap",
+      "kind": "recap",
+      "headline": "Jaxon Smith-Njigba scores 6.2 on Monday night, but Parkers Dead Sons (9) still beat Smiling through it all (11)",
+      "dek": "Seattle-Dallas closed Week 13 with Smith-Njigba 28.97 under his projection. Dead Sons won the matchup 138.14 to 102.02 and finished 2.77 short of the median.",
+      "body": [
+        "Monday night's Seattle-Dallas game was the last one left in Week 13, and it left the weekly picture almost exactly where Sunday had put it. The one piece of damage was done to Parkers Dead Sons (9), who started Jaxon Smith-Njigba as a projected 35.17 and got 6.2.",
+        "Dead Sons still beat Smiling through it all (11) 138.14 to 102.02, a 36.12-point margin that moves them to 10-16. The win came with a cost. The median was 140.91, and Dead Sons missed it by 2.77, so the matchup win was the only result they banked this week. Smith-Njigba's shortfall was 28.97 points, more than ten times the gap to the median. Gods Favorite Jew are 4-22 and got 8.3 from Ryan Flournoy on Monday night.",
+        "The best Monday score belonged to Shake and Bake (12). Zach Charbonnet put up 30.5 and AJ Barner added 18.1, which together with Cooper Kupp's 2.7 made 51.3 points from Seattle. It still was not enough for a matchup win. Shake and Bake finished on 158.46, which cleared the median, but Beasty Boys (8) scored 195.06, the highest total of the week. Shake and Bake are 4-22.",
+        "Lip-Pickers (2) had the other notable Monday player. CeeDee Lamb gave them 21.4, and they finished on 143.7, 2.79 above the median. That bought them a median win and not a head-to-head one, because REFUGEES (5) put up 177.34 and won by 33.64. Lip-Pickers are 22-4, REFUGEES 17-9.",
+        "Elsewhere the night was quiet. Javonte Williams gave Muffin Toppers (3) 7.1 and they won anyway, 128.82 to 103.54 over Commercial Break (6). Muffin Toppers finished below the median and sit at 23-3. Commercial Break took 4.8 from George Pickens and 9.42 from Dak Prescott, and fell to 12-14.",
+        "The week's largest swing came from the Sunday games. The Tax (7) beat Cazzie's on High (1) 173.76 to 129.08, a 44.68-point margin, behind Justin Jefferson's 42.4. Phantom Troupe are 20-6 and still lead the poll with all four first-place votes. The Ripple Effect 👑 (4) beat Chinese Sweatshop (10) by 66.44, 143.68 to 77.24, and are 18-8. Rashid Shaheed's 4.2 on Monday night was part of Sweatshop's 5-21 week."
+      ],
+      "teams": [
+        5,
+        9
+      ],
+      "eventKeys": [],
+      "ballotCount": 4,
+      "box": {
+        "label": "Week 13 · featured matchup",
+        "final": true,
+        "sides": [
+          {
+            "team": 5,
+            "score": 138.14
+          },
+          {
+            "team": 9,
+            "score": 102.02
+          }
+        ]
+      },
+      "watchLabel": "Who decided it — and who is still to play",
+      "watch": [
+        {
+          "name": "Jaxon Smith-Njigba",
+          "pos": "WR",
+          "nfl": "SEA",
+          "team": 5,
+          "note": "Projected as the top receiver of the week and scored 6.2, which left Dead Sons under the median despite a 36.12-point win.",
+          "proj": 35.17,
+          "score": 6.2,
+          "rank": "WR55"
+        },
+        {
+          "name": "Zach Charbonnet",
+          "pos": "RB",
+          "nfl": "SEA",
+          "team": 8,
+          "note": "His 30.5 was the best Monday score and the core of Shake and Bake's 158.46, which still lost to Beasty Boys.",
+          "proj": 26.01,
+          "score": 30.5,
+          "rank": "RB2"
+        },
+        {
+          "name": "CeeDee Lamb",
+          "pos": "WR",
+          "nfl": "DAL",
+          "team": 6,
+          "note": "Gave Lip-Pickers 21.4 in Dallas, enough to clear the median by 2.79 in a head-to-head loss.",
+          "proj": 22.19,
+          "score": 21.4,
+          "rank": "WR11"
+        },
+        {
+          "name": "Javonte Williams",
+          "pos": "RB",
+          "nfl": "DAL",
+          "team": 7,
+          "note": "Scored 7.1 against a 19.44 projection, and Muffin Toppers won anyway.",
+          "proj": 19.44,
+          "score": 7.1,
+          "rank": "RB34"
+        },
+        {
+          "name": "Dak Prescott",
+          "pos": "QB",
+          "nfl": "DAL",
+          "team": 12,
+          "note": "Scored 9.42 against a 25.74 projection as Commercial Break fell 25.28 to Muffin Toppers.",
+          "proj": 25.74,
+          "score": 9.42,
+          "rank": "QB26"
+        }
+      ]
+    },
+    {
       "id": "2026-w13-2026-12-06-snf-recap",
       "date": "2026-12-07T04:10:37.797Z",
       "editorialDate": "2026-12-06",
