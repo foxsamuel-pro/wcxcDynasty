@@ -2,6 +2,69 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w14-2026-12-09-moves",
+      "date": "2026-12-09T21:02:26.314Z",
+      "editorialDate": "2026-12-09",
+      "season": 2026,
+      "week": 14,
+      "slot": "moves",
+      "kind": "trade",
+      "headline": "Commercial Break (7) send a 2027 first-round pick to The Simpsons (6) for Anthony Gould",
+      "dek": "A one-for-one swap of a wide receiver and a first-round pick. REFUGEES are 17-9, Commercial Break are 12-14, and the pick Commercial Break gave up currently projects fourth.",
+      "body": [
+        "Commercial Break (7) have traded their own 2027 first-round pick to The Simpsons (6) in exchange for wide receiver Anthony Gould. The deal is one player against one pick, and nothing else moved.",
+        "The pick is the heavier asset. Commercial Break's 2027 first currently projects at the No. 4 slot, a real selection in a league where the draft is where cheap talent comes from. Commercial Break are 12-14 with 1,892.42 points scored and 1,953.06 allowed, a middling team that has just sold a top-five pick. Andrew has taken a receiver projected for 9.89 points this week.",
+        "For REFUGEES, the move runs the other way. They are 17-9 with 2,032.88 points scored, and Sam has added a first-round pick from a team below .500 without giving up a lineup regular.",
+        "Gould plays for Indianapolis, who visit Philadelphia on Sunday. His 9.89 projection is the WR50 number, and the current lineup data still lists him with REFUGEES, who face Dead Sons (9) as projected favorites, 188.31 to 167.52. Commercial Break meet Lip-Pickers (1), who are projected at 205.33 against 161.77. Whether Gould changes either side's Sunday is not settled by the supplied facts.",
+        "REFUGEES' previous deal, on December 2, was a $1 waiver-budget payment to Shake and Bake with no players in it. This one moves a pick that carries a good deal more than a dollar."
+      ],
+      "teams": [
+        11,
+        12
+      ],
+      "eventKeys": [
+        "trade:1436429136913526784"
+      ],
+      "ballotCount": 4,
+      "txIds": [
+        "1436429136913526784"
+      ],
+      "deals": [
+        {
+          "teams": [
+            "REFUGEES",
+            "Commercial Break"
+          ],
+          "lines": [
+            {
+              "team": "REFUGEES",
+              "gets": [
+                "2027 1st · proj 1.04"
+              ]
+            },
+            {
+              "team": "Commercial Break",
+              "gets": [
+                "Anthony Gould"
+              ]
+            }
+          ]
+        }
+      ],
+      "watchLabel": "Players to watch",
+      "watch": [
+        {
+          "name": "Anthony Gould",
+          "pos": "WR",
+          "nfl": "IND",
+          "team": 11,
+          "note": "The receiver at the centre of the swap, projected for 9.89 against Philadelphia in exchange for a pick that currently projects fourth.",
+          "proj": 9.89,
+          "rank": "WR50"
+        }
+      ]
+    },
+    {
       "id": "2026-w13-2026-12-07-mnf-recap",
       "date": "2026-12-08T07:04:39.334Z",
       "editorialDate": "2026-12-07",
