@@ -2,6 +2,52 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w14-2026-12-10-daily",
+      "date": "2026-12-11T03:30:52.207Z",
+      "editorialDate": "2026-12-10",
+      "season": 2026,
+      "week": 14,
+      "slot": "daily",
+      "kind": "poll",
+      "headline": "Lip-Pickers (1) edge Cazzie's on High (2) by one point to take the top of the Week 14 poll",
+      "dek": "Four ballots are in. Lip-Pickers finish on 45 points to 44 for Phantom Troupe, The Ripple Effect 👑 (3) climb a spot, and Muffin Toppers (4) slide despite the league's best record.",
+      "body": [
+        "Lip-Pickers move from second to first in the Week 14 poll, finishing on 45 points from four ballots. They collected two first-place votes, a second and a third. Cazzie's on High, who held every first-place vote a week ago, drop to second on 44 after taking one first, two seconds and a third.",
+        "The margin is a single point, and the record gives the voters something to work with. Lip-Pickers are 22-4 and have scored 2,299.28. Phantom Troupe are 20-6 with 2,312.9 points for and a league-low 1,768.42 against. The Ripple Effect 👑 are third on 41 points, up from fourth, with one first-place vote and the league's highest scoring total at 2,316.78. They are 18-8.",
+        "The biggest move belongs to Muffin Toppers, who fall from third to fourth with 30 points. They are 23-3, the best record in the league, and their ballots ran from a second place to a last-place 12. That spread of 10 spots is the widest on the board. The Tax climb two places to fifth on 28 points. REFUGEES drop one to sixth on 25 and Commercial Break slip from sixth to seventh on 23.",
+        "Beasty Boys hold eighth on 22 points, with a best vote of fourth and a worst of 12. Dead Sons are ninth on 21, and Chinese Sweatshop are tenth on 15.",
+        "The bottom two are level. Smiling through it all and Shake and Bake both finish on 9 points, with no first-place votes between them. Gods Favorite Jew take eleventh on points scored, 1,587.66 to 1,437.26, which leaves Shake and Bake twelfth for a second straight week. Both teams are 4-22.",
+        "The top of the poll is also on the schedule. Lip-Pickers face Commercial Break and Phantom Troupe meet Muffin Toppers, projected 223.51 to 213.61. The Ripple Effect 👑 play the 4-22 Gods Favorite Jew."
+      ],
+      "teams": [
+        6,
+        4
+      ],
+      "eventKeys": [],
+      "ballotCount": 4,
+      "watchLabel": "Players to watch",
+      "watch": [
+        {
+          "name": "Jahmyr Gibbs",
+          "pos": "RB",
+          "nfl": "DET",
+          "team": 4,
+          "note": "Projected as the top running back of the week at 36.93 points, and the biggest single projection on a Phantom Troupe roster that sits one point behind Lip-Pickers.",
+          "proj": 36.93,
+          "rank": "RB1"
+        },
+        {
+          "name": "Patrick Mahomes",
+          "pos": "QB",
+          "nfl": "KC",
+          "team": 1,
+          "note": "Projected at 32.15, the highest on The Ripple Effect 👑, who gained a spot in this poll.",
+          "proj": 32.15,
+          "rank": "QB1"
+        }
+      ]
+    },
+    {
       "id": "2026-w14-2026-12-09-moves",
       "date": "2026-12-09T21:02:26.314Z",
       "editorialDate": "2026-12-09",
