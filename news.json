@@ -2,6 +2,153 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w14-2026-12-11-moves",
+      "date": "2026-12-11T10:52:03.922Z",
+      "editorialDate": "2026-12-11",
+      "season": 2026,
+      "week": 14,
+      "slot": "moves",
+      "kind": "trade",
+      "headline": "Cazzie's on High (2) get Sione Vaki from Chinese Sweatshop (10) for a 2028 third-round pick",
+      "dek": "Phantom Troupe are 20-6 and add a player. Chinese Sweatshop are 5-21 and take back a pick that began life as The Tax's.",
+      "body": [
+        "Cazzie's on High sent a 2028 third-round pick to Chinese Sweatshop on Thursday night and received Sione Vaki in return. It is a one-for-one deal: a player to the contender, a pick to the team at the bottom of the standings.",
+        "Phantom Troupe are 20-6 and second in this week's poll, with 2,312.9 points scored, the second-most in the league. They face Muffin Toppers this week in a matchup the projections can barely separate, 215.87 to 213.74, and Vaki is not part of that projection. This is a roster addition made with the playoffs in mind, not a repair job.",
+        "Chinese Sweatshop have the other end of it. At 5-21 with 1,631.78 points for and 1,892.99 against, they are not short of reasons to collect future draft capital. The pick is not Phantom Troupe's own. Sweatshop receive it as The Tax's 2028 third, which Phantom Troupe held and have now passed along. Nothing about its position in that round can be known yet, since it depends on a season that has not been played.",
+        "Brady and Dimmy were the managers on the call. Player development coach Tyler Lockett has not been asked to weigh in on whether his team has improved its roster or only its paperwork, and the trade gives him no obvious material either way.",
+        "The deal is small in scale. A third-round pick two drafts away rarely moves a championship race, and Phantom Troupe will only know whether Vaki was worth it when the playoff lineups are set."
+      ],
+      "teams": [
+        3,
+        4
+      ],
+      "eventKeys": [
+        "trade:1436956268102189056"
+      ],
+      "ballotCount": 4,
+      "txIds": [
+        "1436956268102189056"
+      ],
+      "deals": [
+        {
+          "teams": [
+            "Chinese Sweatshop",
+            "Phantom Troupe"
+          ],
+          "lines": [
+            {
+              "team": "Chinese Sweatshop",
+              "gets": [
+                "2028 3rd via The Tax"
+              ]
+            },
+            {
+              "team": "Phantom Troupe",
+              "gets": [
+                "Sione Vaki"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-w14-2026-12-10-tnf-recap",
+      "date": "2026-12-11T10:52:03.922Z",
+      "editorialDate": "2026-12-10",
+      "season": 2026,
+      "week": 14,
+      "slot": "tnf-recap",
+      "kind": "recap",
+      "headline": "Justin Jefferson's 16.8 and Aaron Jones's 10.2 put The Tax (5) up 27-0 on Shake and Bake (12) after Thursday night",
+      "dek": "Vikings-Patriots is final. Jefferson was the best receiver on the slate, Jordan Mason led all running backs, and four matchups sit on the same Thursday numbers.",
+      "body": [
+        "Minnesota's trip to New England is over, and the biggest beneficiary is The Tax. Justin Jefferson scored 16.8, the top receiver score of the night, and Aaron Jones added 10.2, the second-best running back score. That is 27 points banked against Shake and Bake, who have nobody playing Thursday and are 4-22. Jefferson was still 6.96 under his 23.76 projection, but The Tax will take a 27-point head start against a team projected for 147.43 all week.",
+        "Jordan Mason led all running backs with 11.5 for Commercial Break, against a projection of 15.36. That puts Commercial Break ahead of Lip-Pickers (1) 11.5 to 5.5 in the Week 14 matchup. Rhamondre Stevenson was the problem for Lip-Pickers, scoring 5.5 against a 22.29 projection, a shortfall of 16.79. Lip-Pickers are 22-4 and still project 190.81 to 158.05, with Jayden Daniels and Brock Bowers yet to play.",
+        "Kirk Cousins scored 8.14 for The Ripple Effect (3), well short of the 26.94 projected. Gods Favorite Jew (11) lead that game 13.7 to 8.14 because Hunter Henry delivered 10.3, the second-best tight end score of the night, and Mack Hollins added 3.4. The Ripple Effect are still projected at 211.24 to 153.1, so Thursday is a dent, not a verdict.",
+        "T.J. Hockenson's 11.3 was the best tight end score of the night and gives REFUGEES (6) an 11.3-0 lead on Dead Sons (9). Dead Sons project at 174.6 against REFUGEES at 190.91, and Jaxon Smith-Njigba, projected at 28.95, has yet to play.",
+        "Cazzie's on High (2) and Muffin Toppers (4) are still 0-0. Eli Raridon was the lone Phantom Troupe starter in the game and scored nothing, which was apparently enough to rank among the top tight ends on the slate. Phantom Troupe project at 215.87 against 213.74 for Muffin Toppers, and the matchup is entirely ahead of them.",
+        "The median stands at 2.75 for now, and almost every team has more games to play. Sunday supplies the real answers."
+      ],
+      "teams": [
+        2,
+        8
+      ],
+      "eventKeys": [],
+      "ballotCount": 4,
+      "box": {
+        "label": "Week 14 · featured matchup",
+        "final": false,
+        "sides": [
+          {
+            "team": 2,
+            "score": 27,
+            "proj": 203.66,
+            "win": 0.832712386243525
+          },
+          {
+            "team": 8,
+            "score": 0,
+            "proj": 147.43,
+            "win": 0.16728761375647505
+          }
+        ]
+      },
+      "watchLabel": "Who decided it — and who is still to play",
+      "watch": [
+        {
+          "name": "Justin Jefferson",
+          "pos": "WR",
+          "nfl": "MIN",
+          "team": 2,
+          "note": "Scored 16.8, the top receiver score of the night, against a 23.76 projection.",
+          "proj": 23.76,
+          "score": 16.8,
+          "rank": "WR1"
+        },
+        {
+          "name": "Aaron Jones Sr.",
+          "pos": "RB",
+          "nfl": "MIN",
+          "team": 2,
+          "note": "Scored 10.2 against a projection of 15.44.",
+          "proj": 15.44,
+          "score": 10.2,
+          "rank": "RB2"
+        },
+        {
+          "name": "Hunter Henry",
+          "pos": "TE",
+          "nfl": "NE",
+          "team": 9,
+          "note": "Scored 10.3 and put Gods Favorite Jew ahead of The Ripple Effect.",
+          "proj": 12.8,
+          "score": 10.3,
+          "rank": "TE2"
+        },
+        {
+          "name": "Kirk Cousins",
+          "pos": "QB",
+          "nfl": "MIN",
+          "team": 1,
+          "note": "Scored 8.14 against a 26.94 projection.",
+          "proj": 26.94,
+          "score": 8.14,
+          "rank": "QB1"
+        },
+        {
+          "name": "Rhamondre Stevenson",
+          "pos": "RB",
+          "nfl": "NE",
+          "team": 6,
+          "note": "Scored 5.5 against a 22.29 projection, leaving Lip-Pickers behind Commercial Break.",
+          "proj": 22.29,
+          "score": 5.5,
+          "rank": "RB3"
+        }
+      ]
+    },
+    {
       "id": "2026-w14-2026-12-10-daily",
       "date": "2026-12-11T03:30:52.207Z",
       "editorialDate": "2026-12-10",
