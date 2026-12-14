@@ -2,6 +2,164 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w14-2026-12-14-moves",
+      "date": "2026-12-14T06:05:25.719Z",
+      "editorialDate": "2026-12-14",
+      "season": 2026,
+      "week": 14,
+      "slot": "moves",
+      "kind": "injury",
+      "headline": "Tucker Kraft is listed out for The Tax (5), who lead Shake and Bake (12) by 27 with Monday night to play",
+      "dek": "Kraft finished Sunday night with 13.2 against a projection of 14.86. The Tax sit at 146.62, and Shake and Bake's two remaining players are projected for 26.21 between them.",
+      "body": [
+        "Tucker Kraft is now listed out, and his Week 14 is already in the books: 13.2 points in Green Bay's Sunday night game, 1.66 under his projection and the 11th-best tight end score of the week. The status says nothing about when he was hurt, only that he is out, and nothing about his Sunday changes.",
+        "Those 13.2 points are part of the 146.62 The Tax have banked against Shake and Bake, who stand at 119.62. Josh Jacobs led the way with 22.6, well past his 18.25 projection. Caleb Williams added 20.28 and Tetairoa McMillan 18.6, while Kenneth Walker III managed 14 against a projection of 34.3.",
+        "The Tax's side of Monday is quiet. Parker Washington, their only player left in Jacksonville-Pittsburgh, is also listed out and is projected for nothing, so The Tax's projection is the 146.62 they already have. That figure sits below the week's median of 153.34, which matters to a 12-14 team that has been scoring two results every week.",
+        "The matchup itself is still alive. Shake and Bake have 119.62 and a projection of 145.83, which leaves 26.21 to come from two players: Bhayshul Tuten, projected for 16.18 and listed questionable, and Pat Freiermuth, projected for 10.03. The projection puts The Tax ahead by 0.79. The lead is 27 points, so Shake and Bake need nearly their full projection from both players to catch it, and they are 4-22 on the season.",
+        "For The Tax, Kraft's absence is a matter for next week. For this week, the result rests on how a Jaguars running back and a Steelers tight end play Monday night."
+      ],
+      "teams": [
+        2,
+        8
+      ],
+      "eventKeys": [
+        "2026:injury:9484:Out"
+      ],
+      "ballotCount": 4,
+      "injIds": [
+        "9484:Out"
+      ],
+      "watchLabel": "Players to watch",
+      "watch": [
+        {
+          "name": "Tucker Kraft",
+          "pos": "TE",
+          "nfl": "GB",
+          "team": 2,
+          "note": "Scored 13.2 on Sunday night and is now listed out; the points stay in The Tax's total.",
+          "proj": 14.86,
+          "rank": "TE7"
+        },
+        {
+          "name": "Josh Jacobs",
+          "pos": "RB",
+          "nfl": "GB",
+          "team": 2,
+          "note": "Led The Tax with 22.6, more than four points over his projection.",
+          "proj": 18.25,
+          "rank": "RB19"
+        },
+        {
+          "name": "Bhayshul Tuten",
+          "pos": "RB",
+          "nfl": "JAX",
+          "team": 8,
+          "note": "Projected for 16.18 on Monday night and listed questionable. The larger share of what Shake and Bake need.",
+          "proj": 16.18,
+          "rank": "RB23"
+        },
+        {
+          "name": "Pat Freiermuth",
+          "pos": "TE",
+          "nfl": "PIT",
+          "team": 8,
+          "note": "Projected for 10.03 in Pittsburgh's game, the other half of the 26.21 Shake and Bake have left.",
+          "proj": 10.03,
+          "rank": "TE21"
+        }
+      ]
+    },
+    {
+      "id": "2026-w14-2026-12-13-snf-recap",
+      "date": "2026-12-14T06:05:25.719Z",
+      "editorialDate": "2026-12-13",
+      "season": 2026,
+      "week": 14,
+      "slot": "snf-recap",
+      "kind": "recap",
+      "headline": "Jaxon Smith-Njigba's 42.6 lifts Parkers Dead Sons (9) over The Simpsons (6), 189.8 to 171.14",
+      "dek": "Chuba Hubbard's 49.5 was the top score of the day and Cazzie's on High (2) still trail Muffin Toppers (4). One matchup is still open going into Monday night.",
+      "body": [
+        "Parkers Dead Sons beat The Simpsons 189.8 to 171.14, and that result is final: neither side has a player left on Monday. Jaxon Smith-Njigba scored 42.6, the best receiver score of the week and 13.58 over his projection. A week earlier he scored 6.2 on Monday night. Jared Goff added 32.64, Chase Brown 25 against a projection of 13.51, and Bo Nix 24.16. Dead Sons were ranked 9th in the poll and The Simpsons 6th. REFUGEES got 40.94 from Josh Allen and 31.5 from Jameson Williams and still came up 18.66 short.",
+        "Lip-Pickers (1) held off Commercial Break (7) 164.06 to 156.62, another final. Anthony Richardson's 35.7 against a 23.45 projection carried Lip-Pickers and Raheim Sanders scored 28.7. Commercial Break got 32.16 from Sam Darnold and 29.1 from Chris Olave, and finished 7.44 behind.",
+        "Beasty Boys (8) finished with 191.52, the highest score on the day, and lead Chinese Sweatshop (10) by 103.68. Bryce Young scored 32.18 and Baker Mayfield 32.64. Chinese Sweatshop have 87.84 and DK Metcalf, projected for 11.28, is the only player they have left.",
+        "The week's best individual score went to Chuba Hubbard, who put up 49.5 for Cazzie's on High, a total no other player came near. It did not settle the matchup. Phantom Troupe have 126.58 against 163.08 for Muffin Toppers. DeVonta Smith and Eli Raridon each scored nothing, and Saquon Barkley managed 7.6. Mason Rudolph, projected for 17.86, is Phantom Troupe's only player left. Muffin Toppers still have Trevor Lawrence and Jaylen Warren, so the lead has little reason to shrink. Travis Kelce scored 30.5 and Jordan Love 33.68.",
+        "The Ripple Effect (3) lead Smiling through it all (11) 150.06 to 112.92, with Smiling through it all finished and Darnell Washington the one Ripple Effect player left, projected for 7.19. James Cook III scored 29.2, Jonathan Taylor 28.5 and Amon-Ra St. Brown 27.2. Mike Evans scored 3.3 and Patrick Mahomes 17.52 against a 33.41 projection, and it hardly mattered.",
+        "The only close one left is The Tax (5) against Shake and Bake (12). The Tax have 146.62 and nothing projected from Parker Washington. Shake and Bake have 119.62 and Bhayshul Tuten and Pat Freiermuth on Monday, projected for 26.21 together against a deficit of 27."
+      ],
+      "teams": [
+        5,
+        11
+      ],
+      "eventKeys": [],
+      "ballotCount": 4,
+      "box": {
+        "label": "Week 14 · featured matchup",
+        "final": true,
+        "sides": [
+          {
+            "team": 5,
+            "score": 189.8
+          },
+          {
+            "team": 11,
+            "score": 171.14
+          }
+        ]
+      },
+      "watchLabel": "Who decided it — and who is still to play",
+      "watch": [
+        {
+          "name": "Jaxon Smith-Njigba",
+          "pos": "WR",
+          "nfl": "SEA",
+          "team": 5,
+          "note": "Scored 42.6, the week's top receiver score, against a projection of 29.02.",
+          "proj": 29.02,
+          "score": 42.6,
+          "rank": "WR1"
+        },
+        {
+          "name": "Josh Allen",
+          "pos": "QB",
+          "nfl": "BUF",
+          "team": 11,
+          "note": "Scored 40.94, the top quarterback score of the day, in a loss.",
+          "proj": 31.29,
+          "score": 40.94,
+          "rank": "QB1"
+        },
+        {
+          "name": "Chuba Hubbard",
+          "pos": "RB",
+          "nfl": "CAR",
+          "team": 4,
+          "note": "Scored 49.5, the best score of the day, and Phantom Troupe still trail by 36.5.",
+          "proj": 28.4,
+          "score": 49.5,
+          "rank": "RB1"
+        },
+        {
+          "name": "Mason Rudolph",
+          "pos": "QB",
+          "nfl": "PIT",
+          "team": 4,
+          "note": "Projected for 17.86 on Monday night, with Phantom Troupe 36.5 behind.",
+          "proj": 17.86,
+          "rank": "QB28"
+        },
+        {
+          "name": "Bhayshul Tuten",
+          "pos": "RB",
+          "nfl": "JAX",
+          "team": 8,
+          "note": "Projected for 16.18 on Monday night as Shake and Bake try to close a 27-point gap.",
+          "proj": 16.18,
+          "rank": "RB23"
+        }
+      ]
+    },
+    {
       "id": "2026-w14-2026-12-11-moves",
       "date": "2026-12-11T10:52:03.922Z",
       "editorialDate": "2026-12-11",
