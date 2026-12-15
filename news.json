@@ -2,6 +2,87 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w15-2026-12-15-moves",
+      "date": "2026-12-15T05:11:32.316Z",
+      "editorialDate": "2026-12-15",
+      "season": 2026,
+      "week": 15,
+      "slot": "moves",
+      "kind": "injury",
+      "headline": "Jahmyr Gibbs is listed out for Cazzie's on High, and D'Andre Swift and Davante Adams are down for Lip-Pickers",
+      "dek": "Gibbs carried a 31.8 projection, the third-best among running backs this week. Swift is out at 19.44, and Adams is on injured reserve with nothing projected.",
+      "body": [
+        "Three starters across two of the league's top teams were ruled out or placed on injured reserve ahead of Week 15, and the biggest loss belongs to Cazzie's on High.",
+        "Jahmyr Gibbs is listed out for Detroit's Sunday night game at Minnesota. He was projected for 31.8 points, the third-best number among running backs this week. Cazzie's on High (20-8) still show a 225.4 projection against Smiling through it all (4-24) at 178.17, but that figure includes Gibbs's 31.8. The team also lists Ollie Gordon II as out. Gordon was projected for 14.8, so Phantom Troupe have two projected starters to cover before the weekend. The trade for Sione Vaki last week now looks like more than a pick swap. Vaki is a Detroit running back, and Phantom Troupe have a spot for him.",
+        "Lip-Pickers (24-4) have two problems of their own. D'Andre Swift is out for Chicago's Saturday game at Buffalo, which removes 19.44 projected points. Davante Adams is on injured reserve and carries a projection of 0, so the forecast was already counting nothing from him. Lip-Pickers are projected at 212.24 against Muffin Toppers (25-3) at 232.62, a gap of 20.38 that is almost exactly Swift's number. CeeDee Lamb, projected for 24.48, is listed as questionable.",
+        "The league allows three substitutions, so none of these absences is a settled loss. Swift's game is Saturday, which gives Lip-Pickers more time than Cazzie's on High, whose Gibbs plays Sunday night. Manager Ethan has Brock Bowers, Jayden Daniels, George Kittle and Ja'Marr Chase on the roster, and has the option of changing the lineup around Swift and Adams before the games start.",
+        "Gibbs has nothing to do with the standings gap behind them. Phantom Troupe are 20-8 with the league's third-best points total and Lip-Pickers have 24 wins. Neither team is in danger because of one injury report. What the injuries change is margin. Lip-Pickers and Muffin Toppers are the closest matchup of the week on projection, and Swift's absence puts Lip-Pickers on the wrong side of it."
+      ],
+      "teams": [
+        4,
+        6
+      ],
+      "eventKeys": [
+        "2026:injury:9221:Out",
+        "2026:injury:6790:Out",
+        "2026:injury:2133:IR"
+      ],
+      "ballotCount": 0,
+      "injIds": [
+        "9221:Out",
+        "6790:Out",
+        "2133:IR"
+      ],
+      "watchLabel": "Players to watch",
+      "watch": [
+        {
+          "name": "Jahmyr Gibbs",
+          "pos": "RB",
+          "nfl": "DET",
+          "team": 4,
+          "note": "Listed out for Detroit's Sunday night game. His 31.8 projection is the largest on the Cazzie's on High roster, and it is still part of the team's 225.4.",
+          "proj": 31.8,
+          "rank": "RB3"
+        },
+        {
+          "name": "Ollie Gordon II",
+          "pos": "RB",
+          "nfl": "MIA",
+          "team": 4,
+          "note": "Also listed out, with a 14.8 projection, which gives Cazzie's on High a second absence to plan around.",
+          "proj": 14.8,
+          "rank": "RB30"
+        },
+        {
+          "name": "D'Andre Swift",
+          "pos": "RB",
+          "nfl": "CHI",
+          "team": 6,
+          "note": "Out for Chicago's Saturday game at Buffalo. His 19.44 is close to the 20.38 that separates Lip-Pickers from Muffin Toppers on projection.",
+          "proj": 19.44,
+          "rank": "RB17"
+        },
+        {
+          "name": "Davante Adams",
+          "pos": "WR",
+          "nfl": "LAR",
+          "team": 6,
+          "note": "On injured reserve and projected for 0, so the Lip-Pickers forecast already assumes nothing from him.",
+          "proj": 0,
+          "rank": "WR607"
+        },
+        {
+          "name": "CeeDee Lamb",
+          "pos": "WR",
+          "nfl": "DAL",
+          "team": 6,
+          "note": "Questionable and projected for 24.48, the one remaining Lip-Pickers status that could move the forecast further.",
+          "proj": 24.48,
+          "rank": "WR4"
+        }
+      ]
+    },
+    {
       "id": "2026-w14-2026-12-14-moves",
       "date": "2026-12-14T06:05:25.719Z",
       "editorialDate": "2026-12-14",
