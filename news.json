@@ -2,6 +2,88 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w14-2026-12-14-mnf-recap",
+      "date": "2026-12-15T15:21:35.201Z",
+      "editorialDate": "2026-12-14",
+      "season": 2026,
+      "week": 14,
+      "slot": "mnf-recap",
+      "kind": "recap",
+      "headline": "Muffin Toppers (4) beat Cazzie's on High (2) 185.18 to 136.22 as a DeVonta Smith zero undoes Chuba Hubbard's 49.5",
+      "dek": "Week 14 is final after Jaguars-Steelers. Parkers Dead Sons (9) took the closest thing to an upset on Jaxon Smith-Njigba's 42.6, and Beasty Boys (8) posted the week's top score at 191.52.",
+      "body": [
+        "Jaguars-Steelers closed Week 14 and settled the last matchup that still had anything left to play for. The biggest result of the week came from a game that was decided long before Monday: Muffin Toppers (4) beat Cazzie's on High (2), 185.18 to 136.22, a 48.96-point margin that was the second-largest of the week.",
+        "Cazzie's on High, who go by Phantom Troupe, got the best individual score of the whole slate and still lost by almost fifty. Chuba Hubbard put up 49.5, the top mark of the week by nearly seven points. Around him, DeVonta Smith finished on 0 against a projection of 20.3, Saquon Barkley managed 7.6 and Eli Raridon added another 0. Muffin Toppers got 30.5 from Travis Kelce and 33.68 from Jordan Love, and Trevor Lawrence's 12.2 on Monday night, 15.56 under his projection, did not matter. Muffin Toppers are 25-3. Phantom Troupe are 20-8.",
+        "The closest thing to a counterpunch came from Parkers Dead Sons (9), who beat The Simpsons (6), 189.8 to 171.14. Jaxon Smith-Njigba's 42.6 was the top receiver score of the week and Jared Goff added 32.64. REFUGEES got 40.94 from Josh Allen and still came up 18.66 short. Dead Sons' 189.8 was the second-highest total anywhere.",
+        "The highest was Beasty Boys (8), who scored 191.52 against Chinese Sweatshop (10) and won by 90.08, the widest margin on the board. Baker Mayfield's 32.64 and Bryce Young's 32.18 did most of it. Chinese Sweatshop scored 101.44 and are 5-23.",
+        "Lip-Pickers (1) held off Commercial Break (7), 164.06 to 156.62. Anthony Richardson's 35.7 carried a lineup that also got a 0 from Treylon Burks. Commercial Break missed the league median of 157.12 by half a point.",
+        "The Tax (5) beat Shake and Bake (12), 157.62 to 146.22, and cleared the median by half a point themselves. Shake and Bake went into Monday with Bhayshul Tuten and Pat Freiermuth still to play and got 26.6 from the two, about what was projected, which left them 11.4 short. They are 4-24. The Ripple Effect 👑 (3) beat Smiling through it all (11), 151.66 to 112.92, behind James Cook III's 29.2 and Jonathan Taylor's 28.5, even with Mike Evans on 3.3."
+      ],
+      "teams": [
+        7,
+        4
+      ],
+      "eventKeys": [],
+      "ballotCount": 4,
+      "box": {
+        "label": "Week 14 · featured matchup",
+        "final": true,
+        "sides": [
+          {
+            "team": 4,
+            "score": 136.22
+          },
+          {
+            "team": 7,
+            "score": 185.18
+          }
+        ]
+      },
+      "watchLabel": "Who decided it — and who is still to play",
+      "watch": [
+        {
+          "name": "Chuba Hubbard",
+          "pos": "RB",
+          "nfl": "CAR",
+          "team": 4,
+          "note": "Scored 49.5 against a projection of 28.4, the top individual score of the week, and it still wasn't close to enough.",
+          "proj": 28.4,
+          "score": 49.5,
+          "rank": "RB1"
+        },
+        {
+          "name": "DeVonta Smith",
+          "pos": "WR",
+          "nfl": "PHI",
+          "team": 4,
+          "note": "Finished with 0 against a projection of 20.3 in the matchup Cazzie's on High lost by 48.96.",
+          "proj": 20.3,
+          "score": 0,
+          "rank": "WR238"
+        },
+        {
+          "name": "Travis Kelce",
+          "pos": "TE",
+          "nfl": "KC",
+          "team": 7,
+          "note": "Kelce scored 30.5 against a 19.87 projection and led the tight ends.",
+          "proj": 19.87,
+          "score": 30.5,
+          "rank": "TE1"
+        },
+        {
+          "name": "Trevor Lawrence",
+          "pos": "QB",
+          "nfl": "JAX",
+          "team": 7,
+          "note": "Closed Monday night on 12.2, well short of his 27.76 projection, with the game already decided.",
+          "proj": 27.76,
+          "score": 12.2,
+          "rank": "QB25"
+        }
+      ]
+    },
+    {
       "id": "2026-w15-2026-12-15-moves",
       "date": "2026-12-15T05:11:32.316Z",
       "editorialDate": "2026-12-15",
