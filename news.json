@@ -2,6 +2,98 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w14-2026-12-15-daily",
+      "date": "2026-12-16T01:14:09.193Z",
+      "editorialDate": "2026-12-15",
+      "season": 2026,
+      "week": 14,
+      "slot": "daily",
+      "kind": "recap",
+      "headline": "Lip-Pickers (1) beat Commercial Break (7) by 7.44, and Commercial Break finish 0.5 short of the median",
+      "dek": "Week 14 is closed. The Tax (5) cleared the median by exactly the margin Commercial Break missed it, and Lip-Pickers needed a 35.7 from Anthony Richardson Sr. to stay ahead.",
+      "body": [
+        "The closest head-to-head of Week 14 was also the most expensive one. Lip-Pickers (1) beat Commercial Break (7) 164.06 to 156.62, and the median came in at 157.12. Commercial Break lost the matchup by 7.44 and the median by 0.50, which turned a narrow week into a clean sweep for the other side. They are 12-16.",
+        "The Tax (5) landed on the other end of the same number. They scored 157.62, cleared the median by 0.50 and beat Shake and Bake (12) by 11.40, so the same half point that cost Commercial Break a result gave The Tax one. The Tax are 14-14, and Shake and Bake, at 146.22, were under the median as well and are 4-24.",
+        "Lip-Pickers got there in an odd way. Anthony Richardson Sr. scored 35.7 against a projection of 23.45, the best number on the roster by a wide margin. Treylon Burks scored 0 against a projection of 11.32, and Jayden Daniels managed 18.46 against 29.13. Lip-Pickers are 24-4 and still won with a dead weight in the lineup, which is the only reason Commercial Break are not the story for a different reason.",
+        "Commercial Break did not lose for lack of a big game. Chris Olave scored 29.1 and Sam Darnold 32.16, both well over projection. The rest of the lineup gave back most of it: Marvin Harrison Jr. had 7.3, Jerry Jeudy 2.5 and Breece Hall 10.1. Khalil Shakir added 19.8 on a 12.19 projection. Somewhere in that group is half a point, and nobody on the roster can say where.",
+        "Elsewhere the week sorted itself along lines already covered. Beasty Boys posted the week's top score, 191.52, and beat Chinese Sweatshop (10) by 90.08. Muffin Toppers (4) beat Cazzie's on High (2) 185.18 to 136.22, and Parkers Dead Sons (9) beat The Simpsons (6) 189.8 to 171.14 on Jaxon Smith-Njigba's 42.6. REFUGEES still cleared the median with 171.14, so the loss cost them only one result.",
+        "The Ripple Effect 👑 (3) went the other way. They beat Smiling through it all (11), 151.66 to 112.92, but fell 5.46 short of the median, so a win came with a loss attached. Patrick Mahomes scored 17.52 against a projection of 33.41, and Mike Evans scored 3.3. Ripple Effect are 19-9, still well placed, and still the only top-three team that did not get two results out of the week."
+      ],
+      "teams": [
+        6,
+        12
+      ],
+      "eventKeys": [],
+      "ballotCount": 4,
+      "box": {
+        "label": "Week 14 · featured matchup",
+        "final": true,
+        "sides": [
+          {
+            "team": 6,
+            "score": 164.06
+          },
+          {
+            "team": 12,
+            "score": 156.62
+          }
+        ]
+      },
+      "watchLabel": "Who decided it — and who is still to play",
+      "watch": [
+        {
+          "name": "Anthony Richardson Sr.",
+          "pos": "QB",
+          "nfl": "IND",
+          "team": 6,
+          "note": "Scored 35.7 on a 23.45 projection, the biggest single reason Lip-Pickers held off Commercial Break.",
+          "proj": 23.45,
+          "score": 35.7,
+          "rank": "QB3"
+        },
+        {
+          "name": "Treylon Burks",
+          "pos": "WR",
+          "nfl": "WAS",
+          "team": 6,
+          "note": "Scored 0 against a projection of 11.32 and Lip-Pickers still won the matchup.",
+          "proj": 11.32,
+          "score": 0,
+          "rank": "WR251"
+        },
+        {
+          "name": "Chris Olave",
+          "pos": "WR",
+          "nfl": "NO",
+          "team": 12,
+          "note": "Scored 29.1 on an 18.69 projection and still left Commercial Break 7.44 short.",
+          "proj": 18.69,
+          "score": 29.1,
+          "rank": "WR4"
+        },
+        {
+          "name": "Sam Darnold",
+          "pos": "QB",
+          "nfl": "SEA",
+          "team": 12,
+          "note": "Scored 32.16 against a 22.89 projection, the best number on the Commercial Break roster.",
+          "proj": 22.89,
+          "score": 32.16,
+          "rank": "QB9"
+        },
+        {
+          "name": "Khalil Shakir",
+          "pos": "WR",
+          "nfl": "BUF",
+          "team": 12,
+          "note": "Added 19.8 on a 12.19 projection; the team finished 0.50 under the median.",
+          "proj": 12.19,
+          "score": 19.8,
+          "rank": "WR13"
+        }
+      ]
+    },
+    {
       "id": "2026-w14-2026-12-14-mnf-recap",
       "date": "2026-12-15T15:21:35.201Z",
       "editorialDate": "2026-12-14",
