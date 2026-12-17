@@ -2,6 +2,71 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w15-2026-12-16-daily",
+      "date": "2026-12-17T01:45:44.812Z",
+      "editorialDate": "2026-12-16",
+      "season": 2026,
+      "week": 15,
+      "slot": "daily",
+      "kind": "satire",
+      "headline": "Chinese Sweatshop trio file joint grievance after Tyler Lockett's development plan arrives as a 14-page invoice",
+      "dek": "Will Shipley, Makai Lemon and Rashid Shaheed all play the same Saturday game, and Chinese Sweatshop are 5-23 and 59 points behind Dead Sons on the projections.",
+      "body": [
+        "Three Chinese Sweatshop players have submitted a joint written grievance to the league office, and the document opens with the words \"Re: our own coach.\"",
+        "The trouble began Tuesday, when player development coach Tyler Lockett distributed individual development plans to the roster. According to Will Shipley, the plan consisted of a cover sheet, a 14-page schedule of billable development hours and a line item reading \"Shipley, W.: starting from the beginning.\" Shipley is projected for 3.75 this week. He says he had been told the plan was free.",
+        "Makai Lemon, projected for 7.15, filed a separate objection to the same plan on the grounds that his hours were counted twice. Lockett's office confirmed the double count and described it as \"a feature of the programme.\" Rashid Shaheed, projected for 8.13, did not object to the plan at all. He objected to the meeting room, which he says was booked under his name without his knowledge and then used for a session he was not invited to.",
+        "The three share more than a lawyer. All of them play in Saturday's Eagles-Seahawks game, which also happens to be where Jaxon Smith-Njigba is projected for 34.05 for Dead Sons, the team Chinese Sweatshop face this week. Shaheed has asked, in writing, whether he can be recorded as having played for the other side. The request was returned unread. Lockett says the roster is the roster.",
+        "The numbers explain the paperwork. Chinese Sweatshop are 5-23 with 1,733.22 points for and 2,084.52 against, and they carry a projection of 136.76 into a matchup where Dead Sons are projected for 195.91. Dead Sons are 12-16 and have no real claim to dominance, but this week they don't need one. Matthew Stafford at 28.8 is the only thing on the Sweatshop sheet that looks like a normal week, and Stafford has declined to sign anything.",
+        "Lockett, reached outside the meeting room he is reportedly still sitting in, said development is a long process and that the invoice reflects \"the full cost of believing in people.\" He added that a revised plan would follow after Saturday and that the grievance would be considered as part of it, subject to a processing fee.",
+        "The league office has acknowledged receipt. Shipley asked for a stamped copy. He was given a photocopy of a stamp."
+      ],
+      "teams": [
+        3,
+        5
+      ],
+      "eventKeys": [],
+      "ballotCount": 0,
+      "watchLabel": "Players to watch",
+      "watch": [
+        {
+          "name": "Will Shipley",
+          "pos": "RB",
+          "nfl": "PHI",
+          "team": 3,
+          "note": "Projected for 3.75 and holding the development plan that started the dispute; he has asked for a stamped copy of everything.",
+          "proj": 3.75,
+          "rank": "RB62"
+        },
+        {
+          "name": "Makai Lemon",
+          "pos": "WR",
+          "nfl": "PHI",
+          "team": 3,
+          "note": "Says Lockett billed his development hours twice and was told that was a feature.",
+          "proj": 7.15,
+          "rank": "WR80"
+        },
+        {
+          "name": "Rashid Shaheed",
+          "pos": "WR",
+          "nfl": "SEA",
+          "team": 3,
+          "note": "Wants to be recorded as playing for the other side in the same game, and was refused.",
+          "proj": 8.13,
+          "rank": "WR71"
+        },
+        {
+          "name": "Jaxon Smith-Njigba",
+          "pos": "WR",
+          "nfl": "SEA",
+          "team": 5,
+          "note": "Projected for 34.05 in the game Chinese Sweatshop's three grievants share; he is the reason Shaheed wants a transfer.",
+          "proj": 34.05,
+          "rank": "WR1"
+        }
+      ]
+    },
+    {
       "id": "2026-w14-2026-12-15-daily",
       "date": "2026-12-16T01:14:09.193Z",
       "editorialDate": "2026-12-15",
