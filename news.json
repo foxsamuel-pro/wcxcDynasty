@@ -2,6 +2,63 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w15-2026-12-18-moves",
+      "date": "2026-12-18T18:56:17.134Z",
+      "editorialDate": "2026-12-18",
+      "season": 2026,
+      "week": 15,
+      "slot": "moves",
+      "kind": "injury",
+      "headline": "Trevor Lawrence is listed out for Muffin Toppers, with Jordan Love the other quarterback on the roster",
+      "dek": "Lawrence carries a zero projection for Sunday's Jaguars-Texans game. Muffin Toppers are 25-3 and have Love, a QB4 projection at 32.7, on the same roster.",
+      "body": [
+        "Trevor Lawrence is out for Sunday's Jaguars game at Houston, and the projection reflects it: zero points, the 306th quarterback on the board. He is rostered by Muffin Toppers, who are 25-3 with 2,341.36 points for and 1,909.76 against.",
+        "Muffin Toppers do not need to scramble for a replacement. Jordan Love is on the roster and is projected for 32.7 against Miami, fourth among quarterbacks this week. Two quarterbacks can start in this league, so the team can use Love and still have a spot for a second passer if the manager wants one. Who actually goes into the lineup Parker settles before Sunday, and the substitution window is still open.",
+        "The rest of Muffin Toppers' week is not short of numbers. Matthew Golden is projected for 24.66 in the same Green Bay game as Love, Tony Pollard for 27.02 at Tennessee, and Travis Kelce for 17.04 on Monday night. The skill players are already tied to a high-scoring week.",
+        "Lawrence's game also touches three other teams. The Tax have Parker Washington, projected for 16.63, in Jacksonville's receiving group. Cazzie's on High have Brenton Strange at 12.3. Shake and Bake have Bhayshul Tuten, who is questionable at 19.59. If Lawrence is out, the Jaguars will be throwing with someone else, and all three players are tied to that."
+      ],
+      "teams": [
+        7
+      ],
+      "eventKeys": [
+        "2026:injury:7523:Out"
+      ],
+      "ballotCount": 0,
+      "injIds": [
+        "7523:Out"
+      ],
+      "watchLabel": "Players to watch",
+      "watch": [
+        {
+          "name": "Trevor Lawrence",
+          "pos": "QB",
+          "nfl": "JAX",
+          "team": 7,
+          "note": "Listed out for Jaguars at Texans with a zero projection, the lowest figure on the Muffin Toppers roster.",
+          "proj": 0,
+          "rank": "QB306"
+        },
+        {
+          "name": "Jordan Love",
+          "pos": "QB",
+          "nfl": "GB",
+          "team": 7,
+          "note": "The other quarterback on the roster, projected for 32.7 against Miami, fourth at his position this week.",
+          "proj": 32.7,
+          "rank": "QB4"
+        },
+        {
+          "name": "Parker Washington",
+          "pos": "WR",
+          "nfl": "JAX",
+          "team": 2,
+          "note": "The Tax's Jaguars receiver is projected for 16.63 in a game that will be played without Lawrence.",
+          "proj": 16.63,
+          "rank": "WR25"
+        }
+      ]
+    },
+    {
       "id": "2026-w15-2026-12-17-tnf-recap",
       "date": "2026-12-18T06:37:13.428Z",
       "editorialDate": "2026-12-17",
