@@ -2,6 +2,70 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w15-2026-12-18-daily",
+      "date": "2026-12-18T22:49:35.150Z",
+      "editorialDate": "2026-12-18",
+      "season": 2026,
+      "week": 15,
+      "slot": "daily",
+      "kind": "satire",
+      "headline": "Cooper Kupp opens unsanctioned car-park practice to scout Seattle teammate on rival roster",
+      "dek": "Kupp is projected for 8.05 for Shake and Bake, who are 4-24 and have scored fewer points than anyone in the league. Jaxon Smith-Njigba, his Seattle teammate on Parkers Dead Sons, is projected for 31.96.",
+      "body": [
+        "Cooper Kupp was found in the Shake and Bake car park at dawn Friday with two traffic cones, a borrowed whiteboard and a stopwatch, running what he called Seattle Receivers Practice, Unit B. Unit B has one member. Unit A, he told a groundskeeper, is across town on another team's payroll.",
+        "The reason is on the projection sheet. Kupp is projected for 8.05 on Saturday, 70th among receivers. Jaxon Smith-Njigba, who plays the same game for the same franchise and belongs to Parkers Dead Sons, is projected for 31.96, first at the position. Kupp's position is that the two numbers describe one offence and that someone has made an error in the allocation.",
+        "\"I have filed a scouting report on my own teammate,\" Kupp said, handing over eleven pages. \"It concludes that he is good. I want that on the record. I also want to know why the league cannot see that I am standing right next to him.\" Asked how a report that concludes a player is good qualifies as scouting, he said it was a preliminary finding.",
+        "Head coach Tom Brady was reached at the facility and confirmed the practice is not authorised. He added that the car park is also not authorised, and that he has asked for Kupp's locker to be reassigned to the equipment room until the cones are returned. Brady described the move as procedural. Kupp has appealed it in writing.",
+        "The numbers behind the mood are not in dispute. Shake and Bake are 4-24 with 1,583.48 points for, the lowest total in the league, and 2,368.32 against. Their Thursday night was a small version of the season: Keenan Allen scored 2.3 against a projection of 10.99, while Quentin Johnston posted 11.2 against 12.03. Kupp watched both from the car park and logged them as evidence.",
+        "Zach Charbonnet and AJ Barner share Kupp's Saturday game, projected for 23.04 and 10.11, and neither has joined Unit B. Charbonnet reportedly told Kupp he had a game to play. Kupp said the cones were not optional for anyone with a Seattle jersey.",
+        "By late morning Kupp had written to Dead Sons' head coach, Richard Sherman, requesting a joint session with Smith-Njigba, a shared tackling dummy and a ruling on custody of the receiver's catches. Sherman has not replied. Shake and Bake say Kupp will be available Saturday and expects a target share that reflects his seniority."
+      ],
+      "teams": [
+        8
+      ],
+      "eventKeys": [],
+      "ballotCount": 0,
+      "watchLabel": "Players to watch",
+      "watch": [
+        {
+          "name": "Cooper Kupp",
+          "pos": "WR",
+          "nfl": "SEA",
+          "team": 8,
+          "note": "Projected for 8.05 and running his own practice about it. The cones are still in the car park.",
+          "proj": 8.05,
+          "rank": "WR70"
+        },
+        {
+          "name": "Jaxon Smith-Njigba",
+          "pos": "WR",
+          "nfl": "SEA",
+          "team": 5,
+          "note": "The subject of Kupp's eleven-page report. Projected for 31.96, the top receiver number of the week.",
+          "proj": 31.96,
+          "rank": "WR1"
+        },
+        {
+          "name": "Zach Charbonnet",
+          "pos": "RB",
+          "nfl": "SEA",
+          "team": 8,
+          "note": "Projected for 23.04 in the same Seattle game and has declined to join Unit B.",
+          "proj": 23.04,
+          "rank": "RB13"
+        },
+        {
+          "name": "Keenan Allen",
+          "pos": "WR",
+          "nfl": "SF",
+          "team": 8,
+          "note": "Scored 2.3 against a projection of 10.99 on Thursday, which Kupp has filed as Exhibit C.",
+          "proj": 10.99,
+          "rank": "WR48"
+        }
+      ]
+    },
+    {
       "id": "2026-w15-2026-12-18-moves",
       "date": "2026-12-18T18:56:17.134Z",
       "editorialDate": "2026-12-18",
