@@ -2,6 +2,101 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w15-2026-12-17-tnf-recap",
+      "date": "2026-12-18T06:37:13.428Z",
+      "editorialDate": "2026-12-17",
+      "season": 2026,
+      "week": 15,
+      "slot": "tnf-recap",
+      "kind": "recap",
+      "headline": "Christian McCaffrey's 29.7 puts THE REFUGEES up 11.6 on The Ripple Effect 👑 after Thursday night",
+      "dek": "49ers-Chargers is final. McCaffrey matched his projection to the decimal, Mike Evans fell 3.4 short of his, and Ripple Effect still carry the bigger projection into the weekend.",
+      "body": [
+        "The only game on the Thursday slate is final, and it left the league's headline matchup with a lead for the underdog. Christian McCaffrey scored 29.7 for THE REFUGEES, the top running back total of the night and a hair under his 29.72 projection. Mike Evans answered with 18.1 for The Ripple Effect 👑, the best receiver score on the slate but 3.4 below his projection of 21.5. REFUGEES lead 29.7 to 18.1.",
+        "That 11.6 is a small number set against what is left. The Ripple Effect 👑 have nine starters still to play, and their remaining projection is about 223.5. REFUGEES have nine to go as well, projected at about 170.3. Ripple Effect are 19-9 and REFUGEES are 18-10, so the early deficit is Ripple Effect's to make up, and the projections say they have the players to do it. Everything from Saturday through Monday night is still open.",
+        "Elsewhere, Parkers Dead Sons took the smallest possible lead on Chinese Sweatshop. Ladd McConkey put up 3.8 against a projection of 18.35, and Dead Sons lead 3.8 to 0 only because Chinese Sweatshop had nobody in this game. Dead Sons are projected at 181.9 for the week against 136.85, and the biggest piece of that is Jaxon Smith-Njigba, who plays Saturday and is projected at 33.53.",
+        "The other 49ers and Chargers starters were spread across matchups that did not feature in the headline. Brock Purdy gave Gods Favorite Jew 26.98 against a 35.62 projection, the second-best quarterback total of the night, and Deebo Samuel Sr. added 8.5. Shake and Bake got 11.2 from Quentin Johnston and 2.3 from Keenan Allen. Lip-Pickers took 16.8 from George Kittle, the second-best tight end score of the slate, a little under his 21.07 projection.",
+        "Thursday night is done and it settled nothing. The Ripple Effect 👑 and REFUGEES now go into the weekend separated by one big McCaffrey game, and Ripple Effect still hold the better roster by projection."
+      ],
+      "teams": [
+        1,
+        11
+      ],
+      "eventKeys": [],
+      "ballotCount": 0,
+      "box": {
+        "label": "Week 15 · featured matchup",
+        "final": false,
+        "sides": [
+          {
+            "team": 1,
+            "score": 18.1,
+            "proj": 245.04,
+            "win": 0.7397309371016987
+          },
+          {
+            "team": 11,
+            "score": 29.7,
+            "proj": 200.02,
+            "win": 0.2602690628983013
+          }
+        ]
+      },
+      "watchLabel": "Who decided it — and who is still to play",
+      "watch": [
+        {
+          "name": "Christian McCaffrey",
+          "pos": "RB",
+          "nfl": "SF",
+          "team": 11,
+          "note": "Scored 29.7 against a 29.72 projection and is the reason REFUGEES lead after Thursday.",
+          "proj": 29.72,
+          "score": 29.7,
+          "rank": "RB1"
+        },
+        {
+          "name": "Mike Evans",
+          "pos": "WR",
+          "nfl": "SF",
+          "team": 1,
+          "note": "Posted 18.1, the best receiver total on the slate, but finished 3.4 under his projection.",
+          "proj": 21.5,
+          "score": 18.1,
+          "rank": "WR1"
+        },
+        {
+          "name": "Ladd McConkey",
+          "pos": "WR",
+          "nfl": "LAC",
+          "team": 5,
+          "note": "Scored 3.8 against an 18.35 projection, leaving Dead Sons only a sliver ahead of Chinese Sweatshop.",
+          "proj": 18.35,
+          "score": 3.8,
+          "rank": "WR5"
+        },
+        {
+          "name": "Brock Purdy",
+          "pos": "QB",
+          "nfl": "SF",
+          "team": 9,
+          "note": "Scored 26.98 against a 35.62 projection, the second-best quarterback total on the slate.",
+          "proj": 35.62,
+          "score": 26.98,
+          "rank": "QB2"
+        },
+        {
+          "name": "George Kittle",
+          "pos": "TE",
+          "nfl": "SF",
+          "team": 6,
+          "note": "Caught the second-best tight end score of the night with 16.8 against a 21.07 projection.",
+          "proj": 21.07,
+          "score": 16.8,
+          "rank": "TE2"
+        }
+      ]
+    },
+    {
       "id": "2026-w15-2026-12-17-daily",
       "date": "2026-12-18T00:24:26.041Z",
       "editorialDate": "2026-12-17",
