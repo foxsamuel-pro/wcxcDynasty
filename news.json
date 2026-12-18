@@ -2,6 +2,101 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w15-2026-12-17-daily",
+      "date": "2026-12-18T00:24:26.041Z",
+      "editorialDate": "2026-12-17",
+      "season": 2026,
+      "week": 15,
+      "slot": "daily",
+      "kind": "poll",
+      "headline": "Week 15 power rankings open with no ballots, so Lip-Pickers' Week 14 top spot stands",
+      "dek": "Zero ballots are in at publication, which means there is no new table. The last published poll had Lip-Pickers on 45 points, one ahead of Phantom Troupe.",
+      "body": [
+        "No ballots have been cast for Week 15 as of publication, so there is no power ranking to report. A table built on nothing would be invented, and this paper does not invent tables.",
+        "The most recent poll still stands as the last word. Lip-Pickers took first with 45 points and two first-place votes, one point clear of Phantom Troupe on 44. The Ripple Effect 👑 were third on 41, Muffin Toppers fourth on 30 and The Tax fifth on 28. At the bottom, Smiling through it all and Shake and Bake were tied on 9 points.",
+        "The results since then give voters plenty to work with. Lip-Pickers are 24-4 with 2,463.34 points. Muffin Toppers lead the league at 25-3 and have conceded the fewest points, 1,909.76. The Ripple Effect have scored the most, 2,468.44, and are 19-9. Phantom Troupe are 20-8 with 2,449.12 points for.",
+        "Week 15 games begin tonight with Chargers-49ers. The rankings will be reported once there are ballots to count."
+      ],
+      "teams": [
+        6,
+        4
+      ],
+      "eventKeys": [],
+      "ballotCount": 0
+    },
+    {
+      "id": "2026-w15-2026-12-17-tnf-preview",
+      "date": "2026-12-18T00:24:26.041Z",
+      "editorialDate": "2026-12-17",
+      "season": 2026,
+      "week": 15,
+      "slot": "tnf-preview",
+      "kind": "matchup",
+      "headline": "Chargers-49ers opens Week 15 with Mike Evans and Christian McCaffrey on opposite sides of The Ripple Effect 👑 and REFUGEES",
+      "dek": "The Ripple Effect are projected at 248.63 against 200.04 for REFUGEES, and the only Thursday starters in that matchup both play for San Francisco. Ladd McConkey is the other starter on the slate.",
+      "body": [
+        "Thursday Night Football is a single game, Chargers at 49ers, and it touches two of the four matchups on the board. The one with real consequences for the standings is The Ripple Effect 👑 against REFUGEES.",
+        "The Ripple Effect are 19-9 with 2,468.44 points, the most in the league, and carry a projection of 248.63 into the week. REFUGEES are 18-10 with 2,204.02 points and are projected at 200.04. That is a gap of 48.59 points before anyone plays, and the difference is largely about depth: The Ripple Effect have ten starters projected for double figures from top to bottom.",
+        "Both teams have exactly one player in tonight's game, and both are San Francisco players. Mike Evans is projected for 21.5, the 13th-ranked receiver of the week, and he is The Ripple Effect's only Thursday starter. Christian McCaffrey is projected for 29.72, fourth among running backs, and is REFUGEES' only Thursday starter. McCaffrey's number is the largest single projection in the game, so REFUGEES have the better chance of opening a lead tonight. The Ripple Effect will then spend the weekend either defending against it or erasing it.",
+        "The other Thursday starter in this slate is Ladd McConkey, projected for 18.35 for Parkers Dead Sons, the 21st-ranked receiver. Dead Sons are 12-16 and are projected at 196.22 against Chinese Sweatshop's 136.73, a margin of nearly 60 points. Chinese Sweatshop have nobody in this game, so McConkey's night will go on the board with no immediate answer.",
+        "Kickoff is 8:15 PM Eastern. Nobody in any of these matchups has a score yet."
+      ],
+      "teams": [
+        1,
+        11
+      ],
+      "eventKeys": [],
+      "ballotCount": 0,
+      "box": {
+        "label": "Week 15 · featured matchup",
+        "final": false,
+        "sides": [
+          {
+            "team": 1,
+            "score": 0,
+            "proj": 248.63,
+            "win": 0.7392348397602115
+          },
+          {
+            "team": 11,
+            "score": 0,
+            "proj": 200.04,
+            "win": 0.26076516023978846
+          }
+        ]
+      },
+      "watchLabel": "Players to watch",
+      "watch": [
+        {
+          "name": "Mike Evans",
+          "pos": "WR",
+          "nfl": "SF",
+          "team": 1,
+          "note": "The Ripple Effect's only Thursday starter. Projected for 21.5, 13th among receivers this week.",
+          "proj": 21.5,
+          "rank": "WR13"
+        },
+        {
+          "name": "Christian McCaffrey",
+          "pos": "RB",
+          "nfl": "SF",
+          "team": 11,
+          "note": "REFUGEES' only Thursday starter and the highest projection in the game at 29.72, fourth among running backs.",
+          "proj": 29.72,
+          "rank": "RB4"
+        },
+        {
+          "name": "Ladd McConkey",
+          "pos": "WR",
+          "nfl": "LAC",
+          "team": 5,
+          "note": "Dead Sons' Thursday starter, projected for 18.35. Chinese Sweatshop have no one in this game, so whatever he scores goes unanswered until Saturday.",
+          "proj": 18.35,
+          "rank": "WR21"
+        }
+      ]
+    },
+    {
       "id": "2026-w15-2026-12-16-daily",
       "date": "2026-12-17T01:45:44.812Z",
       "editorialDate": "2026-12-16",
