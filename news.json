@@ -2,6 +2,74 @@
   "note": "Scheduled editions written by Claude Code from WCXC league data. Satire is labeled fiction.",
   "articles": [
     {
+      "id": "2026-w15-2026-12-19-moves",
+      "date": "2026-12-19T07:57:40.431Z",
+      "editorialDate": "2026-12-19",
+      "season": 2026,
+      "week": 15,
+      "slot": "moves",
+      "kind": "injury",
+      "headline": "Jeremiyah Love is on injured reserve, and Chinese Sweatshop's Week 15 projection takes the hit",
+      "dek": "Love was projected for 12.68 in Sunday's Cardinals-Jets game. Chinese Sweatshop are 5-23 and trail Dead Sons by about 38 points on the projections.",
+      "body": [
+        "Jeremiyah Love is listed on injured reserve, which puts Chinese Sweatshop's Sunday plans in question. The Arizona running back carries a 12.68 projection for the Cardinals' home game against the Jets. That ranks him RB39 this week. Chinese Sweatshop had him among their starters going into the weekend.",
+        "The number is modest, but the team has little room for it. Chinese Sweatshop are 5-23 with 1,733.22 points scored and 2,084.52 allowed. Only Shake and Bake (1,583.48) and Smiling through it all, who are known as Gods Favorite Jew (1,700.58), have scored fewer. This week they meet Dead Sons, who are 12-16 and hold a projection of 185.14 against 147.48. Dead Sons already have 3.8 on the board from Ladd McConkey's Thursday night.",
+        "Love is not the best player on this roster. Matthew Stafford (26.37), Ashton Jeanty (19.56), DJ Moore (19.41) and Isaiah Likely (18.59) all project higher. With three substitutions allowed, the decision on Love's replacement belongs to Brady, and nothing in the facts shows what he has done. What is clear is that the Cardinals game is one of the Sunday-morning slate, and Love's status leaves his production off the table for a team that does not have much to spare.",
+        "The Cardinals-Jets game also matters elsewhere in the league. Trey McBride, a Ripple Effect starter, projects for 21.61 in it. Geno Smith (28.24) starts for The Tax, and Braelon Allen (17.4) starts for Dead Sons. On Chinese Sweatshop's own roster, Mason Taylor is the other player in the game, projected for 9.79.",
+        "Player development coach Tyler Lockett has not commented on the matter."
+      ],
+      "teams": [
+        3,
+        5
+      ],
+      "eventKeys": [
+        "2026:injury:13287:IR"
+      ],
+      "ballotCount": 0,
+      "injIds": [
+        "13287:IR"
+      ],
+      "watchLabel": "Players to watch",
+      "watch": [
+        {
+          "name": "Jeremiyah Love",
+          "pos": "RB",
+          "nfl": "ARI",
+          "team": 3,
+          "note": "On injured reserve with a 12.68 projection for the Cardinals' game against the Jets.",
+          "proj": 12.68,
+          "rank": "RB39"
+        },
+        {
+          "name": "Mason Taylor",
+          "pos": "TE",
+          "nfl": "NYJ",
+          "team": 3,
+          "note": "The other Chinese Sweatshop player in Cardinals-Jets, projected for 9.79.",
+          "proj": 9.79,
+          "rank": "TE23"
+        },
+        {
+          "name": "Matthew Stafford",
+          "pos": "QB",
+          "nfl": "LAR",
+          "team": 3,
+          "note": "The highest projection on the roster at 26.37, which has to carry a team 38 points behind.",
+          "proj": 26.37,
+          "rank": "QB17"
+        },
+        {
+          "name": "Braelon Allen",
+          "pos": "RB",
+          "nfl": "NYJ",
+          "team": 5,
+          "note": "Dead Sons' back in the same game, projected for 17.4.",
+          "proj": 17.4,
+          "rank": "RB27"
+        }
+      ]
+    },
+    {
       "id": "2026-w15-2026-12-18-daily",
       "date": "2026-12-18T22:49:35.150Z",
       "editorialDate": "2026-12-18",
